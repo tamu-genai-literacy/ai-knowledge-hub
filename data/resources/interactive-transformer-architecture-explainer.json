@@ -1,0 +1,10 @@
+{
+  "title": "Interactive Transformer Architecture Explainer",
+  "url": "https://poloclub.github.io/transformer-explainer/",
+  "type": "Tool",
+  "topics": [
+    "Transformers"
+  ],
+  "summary": "Interactive tool visualizing Transformer internal mechanics and text generation",
+  "added": "2025-12-08"
+}

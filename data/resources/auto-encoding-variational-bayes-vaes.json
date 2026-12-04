@@ -1,0 +1,9 @@
+{
+  "title": "Auto-Encoding Variational Bayes (VAEs)",
+  "url": "https://arxiv.org/abs/1312.6114",
+  "type": "Paper",
+  "topics": [
+    "Variational Autoencoders"
+  ],
+  "added": "2025-12-08"
+}

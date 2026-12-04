@@ -1,0 +1,9 @@
+{
+  "title": "HuggingFace: Fine-tuning LLMs with RLHF",
+  "url": "https://huggingface.co/blog/trl-peft",
+  "type": "Site",
+  "topics": [
+    "RLHF"
+  ],
+  "added": "2025-12-08"
+}

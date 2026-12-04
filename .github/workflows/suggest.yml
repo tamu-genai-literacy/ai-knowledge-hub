@@ -1,0 +1,91 @@
+name: Suggestion to pull request
+
+# Turns a "Suggest a resource" issue into a pull request that adds one data file.
+# Issue text is untrusted: it only reaches scripts through environment variables.
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions: {}
+
+concurrency:
+  group: suggest-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  intake:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'resource-suggestion') &&
+      github.event.issue.state == 'open' &&
+      (github.event.action != 'labeled' || github.event.label.name == 'resource-suggestion')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+      BRANCH: suggest/issue-${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Stop if a pull request branch already exists
+        id: existing
+        env:
+          ACTION: ${{ github.event.action }}
+        run: |
+          if git ls-remote --exit-code --heads origin "$BRANCH" > /dev/null; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+            pr=$(gh pr list --head "$BRANCH" --state all --json url --jq '.[0].url // ""')
+            if [ "$ACTION" = "edited" ]; then
+              gh issue comment "$NUMBER" --body "This suggestion already has a pull request (${pr:-branch $BRANCH}). Please suggest changes there; editing the issue no longer updates it."
+            fi
+          fi
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.existing.outputs.exists != 'true'
+        with:
+          node-version: 22
+      - name: Build the data file
+        id: make
+        if: steps.existing.outputs.exists != 'true'
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          set +e
+          node scripts/issue-to-resource.mjs 2> problems.txt
+          status=$?
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          exit 0
+      - name: Explain problems
+        if: steps.existing.outputs.exists != 'true' && steps.make.outputs.status != '0'
+        run: |
+          {
+            echo "Thanks for the suggestion! The automatic check found a problem:"
+            echo
+            cat problems.txt
+            echo
+            echo "Please edit the issue to fix it; the check runs again when you save."
+          } > comment.md
+          gh issue comment "$NUMBER" --body-file comment.md
+          gh issue edit "$NUMBER" --add-label needs-changes
+      - name: Open the pull request
+        if: steps.existing.outputs.exists != 'true' && steps.make.outputs.status == '0'
+        env:
+          FILE: ${{ steps.make.outputs.file }}
+          TITLE: ${{ steps.make.outputs.title }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add -- "$FILE"
+          git commit -m "Add resource: $TITLE" -m "Suggested in #$NUMBER."
+          git push origin "$BRANCH"
+          gh issue edit "$NUMBER" --remove-label needs-changes || true
+          # shellcheck disable=SC2016 # backticks are Markdown, not command substitution
+          printf 'Adds `%s`, suggested in #%s.\n\nCloses #%s\n\nReviewer: check the link, topics and description, then merge.\n' "$FILE" "$NUMBER" "$NUMBER" > body.md
+          url=$(gh pr create --head "$BRANCH" --base main --title "Add resource: $TITLE" --body-file body.md --label resource-suggestion)
+          gh issue comment "$NUMBER" --body "Thanks! The check passed and opened $url for a maintainer to review."
+          gh workflow run ci.yml --ref "$BRANCH"

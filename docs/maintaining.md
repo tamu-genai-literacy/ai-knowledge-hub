@@ -1,0 +1,49 @@
+# Maintaining the hub
+
+## Reviewing a suggestion
+
+1. A suggestion arrives as an issue labelled `resource-suggestion`. The **Suggestion to pull request** workflow
+   validates it and either comments with problems (label `needs-changes`) or opens a pull request.
+2. Open the pull request and check that:
+   - the link opens and is the original source;
+   - the type and topics fit;
+   - the description is accurate.
+   You can edit the file in the pull request before merging. Once the pull request exists, editing the
+   issue no longer changes it, so your edits are never overwritten.
+3. Merge it. The site redeploys in about a minute, and the issue closes automatically.
+
+Pull requests opened by the bot do not trigger workflows on their own, so the bot starts the **Check**
+workflow itself. If a check is missing, open the **Actions** tab, choose **Check**, then **Run workflow** on the branch.
+
+## Reviewing AI summary drafts
+
+On the 1st of each month (or when you click **Actions → Draft AI summaries → Run workflow**),
+the workflow drafts a summary, prerequisites, time and difficulty for up to 10 resources that have no summary.
+It then opens a pull request labelled `ai-summary`. Check each draft against its source, and edit or delete anything wrong.
+Drafted fields stay labelled **AI-written** on the site. To keep a reviewed field but drop the label, remove the field
+from `ai_generated`. Do this only if you rewrote the text yourself.
+
+This needs the repository secret `OPENROUTER_API_KEY`. The model defaults to `openrouter/auto`; to choose one,
+set the repository variable `OPENROUTER_MODEL`.
+
+## Recommended repository settings
+
+- **Settings → Pages:** source **GitHub Actions**.
+- **Settings → Actions → General:** workflow permissions **Read repository contents**, plus
+  **Allow GitHub Actions to create and approve pull requests**.
+- **Settings → Branches → main:** require a pull request and the **validate** check before merging, and block force pushes.
+  Require approvals only once there are two or more maintainers, because GitHub does not let you approve your own pull request.
+- **Settings → Code security:** turn on private vulnerability reporting, Dependabot alerts and secret scanning.
+- **Settings → General:** tick **Template repository** so other campuses can click **Use this template**.
+
+## Editing topics and the Explore map
+
+- `data/topics.json`: the topic list and the order of sections on Browse. Keep the topic list in
+  `.github/ISSUE_TEMPLATE/suggest-resource.yml` the same; `npm test` checks this.
+- `data/taxonomy.json`: the Explore tree. A leaf claims resources by exact `titles` or `contentTypes` first,
+  then by `tags` (topics). Each resource appears once. Resources no leaf claims still appear on Browse.
+
+## Releasing
+
+Update `CHANGELOG.md` and the `version` in `package.json` and `CITATION.cff`, then create a GitHub release with a
+`vX.Y.Z` tag.

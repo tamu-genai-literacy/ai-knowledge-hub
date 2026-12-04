@@ -1,0 +1,391 @@
+[
+  {
+    "id": "foundations",
+    "label": "Foundations",
+    "color": "#7ab8e8",
+    "children": [
+      {
+        "id": "neural-networks",
+        "label": "Neural Networks",
+        "children": [
+          {
+            "id": "how-networks-learn",
+            "label": "How Networks Learn",
+            "titles": [
+              "But what is a neural network? | DL1 by 3B1B",
+              "Gradient descent, how neural networks learn |DL2 by 3B1B",
+              "Backpropagation, step-by-step | DL3 by 3B1B",
+              "Backpropagation calculus | DL4 by 3B1B"
+            ]
+          },
+          {
+            "id": "interactive-visualizers",
+            "label": "Interactive Visualizers",
+            "titles": [
+              "Tinker with a Neural Network",
+              "Loss Landscape",
+              "Visualize Neural Network",
+              "Neural Network 3D Simulation",
+              "sentdex animations"
+            ]
+          },
+          {
+            "id": "network-types",
+            "label": "Network Types & Design",
+            "titles": [
+              "Six Types of Neural Networks",
+              "Neural Network Types",
+              "Designing your Neural Network",
+              "CheatSheet-AI",
+              "CheatSheets for NN Web Search"
+            ],
+            "tags": [
+              "Neural Networks"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dl-study-material",
+        "label": "Deep Learning Study Material",
+        "children": [
+          {
+            "id": "textbooks",
+            "label": "Textbooks",
+            "titles": [
+              "Deep Learning by Ian Goodfellow and Yoshua Bengio and Aaron Courville",
+              "Deep Learning by Chris Bishop",
+              "Neural Networks and Deep Learning"
+            ],
+            "tags": [
+              "Deep Learning"
+            ]
+          },
+          {
+            "id": "lecture-notes",
+            "label": "Lecture Notes",
+            "titles": [
+              "Introduction to Neural Networks by Philipp Koehn",
+              "Machine Traslation by Philis Koehn",
+              "Neural Networks by Joaquin Vanschoren"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "learning-approaches",
+        "label": "Learning Approaches",
+        "children": [
+          {
+            "id": "energy-based",
+            "label": "Energy-Based Learning",
+            "titles": [
+              "A Tutorial on Energy-Based Learning",
+              "Yann LeCun | The Energy-Based Learning Model"
+            ]
+          },
+          {
+            "id": "history-of-ai",
+            "label": "History of AI",
+            "titles": [
+              "The moment we stopped understanding AI [AlexNet]",
+              "The Coming Wave by Mustafa Suleyman"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "generative-ai",
+    "label": "Generative AI",
+    "color": "#d39ae6",
+    "children": [
+      {
+        "id": "generative-models",
+        "label": "Generative Models",
+        "children": [
+          {
+            "id": "gans",
+            "label": "GANs",
+            "tags": [
+              "GANs"
+            ]
+          },
+          {
+            "id": "vaes",
+            "label": "VAEs",
+            "tags": [
+              "Variational Autoencoders"
+            ]
+          },
+          {
+            "id": "diffusion",
+            "label": "Diffusion",
+            "tags": [
+              "Unsupervised"
+            ]
+          },
+          {
+            "id": "generative-books",
+            "label": "Books & Courses",
+            "titles": [
+              "Generative Deep Learning by David Foster",
+              "Deep Generative Modeling by Jakub M. Tomczak",
+              "Deep Generative Models, Stanford U."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "llms",
+    "label": "Large Language Models",
+    "color": "#9ea6f0",
+    "children": [
+      {
+        "id": "llm-architecture",
+        "label": "Architecture",
+        "children": [
+          {
+            "id": "transformers",
+            "label": "Transformers",
+            "tags": [
+              "Transformers"
+            ]
+          },
+          {
+            "id": "mixture-of-experts",
+            "label": "Mixture of Experts",
+            "tags": [
+              "Mixture of Experts"
+            ]
+          },
+          {
+            "id": "scaling-laws",
+            "label": "Scaling Laws",
+            "tags": [
+              "NN Scaling Laws"
+            ]
+          },
+          {
+            "id": "foundation-models",
+            "label": "Foundation Models",
+            "titles": [
+              "LLaMA: Open and Efficient Foundation Language Models",
+              "Flamingo: a Visual Language Model for Few-Shot Learning",
+              "Large Concept Models from Meta",
+              "On the Opportunities and Risks of Foundation Models",
+              "Hands-On Large Language Models By Jay Alammar, Maarten Grootendorst"
+            ],
+            "tags": [
+              "LLMs"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "training-alignment",
+        "label": "Training & Alignment",
+        "children": [
+          {
+            "id": "instruction-tuning",
+            "label": "Instruction Tuning",
+            "titles": [
+              "Introducing FLAN: More generalizable Language Models with Instruction Fine-Tuning",
+              "Scaling Instruction-Finetuned Language Models"
+            ]
+          },
+          {
+            "id": "rlhf",
+            "label": "RLHF & Preference Learning",
+            "tags": [
+              "RLHF"
+            ]
+          },
+          {
+            "id": "safety",
+            "label": "Safety",
+            "titles": [
+              "Best-of-N Jailbreaking"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prompting-reasoning",
+        "label": "Prompting & Reasoning",
+        "children": [
+          {
+            "id": "prompt-engineering",
+            "label": "Prompt Engineering",
+            "tags": [
+              "Prompt Engineering"
+            ]
+          },
+          {
+            "id": "reasoning-methods",
+            "label": "Reasoning Methods",
+            "titles": [
+              "ReAct: Synergizing Reasoning and Acting in Language Models",
+              "PAL: Program-aided Language Models"
+            ]
+          },
+          {
+            "id": "dspy",
+            "label": "DSPy",
+            "tags": [
+              "DSPy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "building-apps",
+    "label": "Building AI Apps",
+    "color": "#7fcfae",
+    "children": [
+      {
+        "id": "agents",
+        "label": "Agents",
+        "children": [
+          {
+            "id": "crewai",
+            "label": "crewAI",
+            "titles": [
+              "Multi AI Agent Systems with crewAI",
+              "Practical Multi AI Agents and Advanced Use Cases with crewAI"
+            ]
+          },
+          {
+            "id": "autogen",
+            "label": "AutoGen",
+            "titles": [
+              "AI Agentic Design Patterns with AutoGen"
+            ]
+          },
+          {
+            "id": "more-agents",
+            "label": "More on Agents",
+            "tags": [
+              "Agentic AI"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "frameworks",
+        "label": "Frameworks",
+        "children": [
+          {
+            "id": "langchain",
+            "label": "LangChain",
+            "tags": [
+              "LangChain"
+            ]
+          },
+          {
+            "id": "hugging-face",
+            "label": "Hugging Face & Gradio",
+            "tags": [
+              "Hugging Face/Gradio"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rag",
+        "label": "Retrieval (RAG)",
+        "tags": [
+          "RAG"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tools-platforms",
+    "label": "Tools & Platforms",
+    "color": "#efc27e",
+    "children": [
+      {
+        "id": "coding-environments",
+        "label": "Coding Environments",
+        "titles": [
+          "Google Colab",
+          "Jupyter",
+          "VSCode",
+          "replit",
+          "Github",
+          "Tensorflow"
+        ]
+      },
+      {
+        "id": "model-access",
+        "label": "Model Access",
+        "children": [
+          {
+            "id": "cloud-playgrounds",
+            "label": "Cloud Playgrounds",
+            "titles": [
+              "Google AI Studio",
+              "OpenAI Playground",
+              "Anthropic Claude Console"
+            ]
+          },
+          {
+            "id": "local-models",
+            "label": "Run Models Locally",
+            "titles": [
+              "LM Studio",
+              "AnythingLLM",
+              "Open WebUI"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "evaluate-compare",
+        "label": "Evaluate & Compare",
+        "titles": [
+          "LMArena",
+          "livebench.ai",
+          "Weights & Biases (WandB)"
+        ],
+        "tags": [
+          "Platforms/Tools"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "people",
+    "label": "People to Follow",
+    "color": "#ef9fae",
+    "children": [
+      {
+        "id": "experts",
+        "label": "Experts",
+        "contentTypes": [
+          "Expert"
+        ],
+        "titles": [
+          "Andrej Karpathy"
+        ]
+      },
+      {
+        "id": "youtube-channels",
+        "label": "YouTube Channels",
+        "titles": [
+          "3Blue1Brown",
+          "StatQuest",
+          "Serrano Academy",
+          "AI Search",
+          "Jay Alammar"
+        ]
+      }
+    ]
+  }
+]

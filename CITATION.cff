@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the AI Knowledge Hub in research or teaching, please cite it as below."
+type: software
+title: "AI Knowledge Hub"
+abstract: "An open, curated library of resources for learning generative AI, served as a static site with community contributions. Part of the Texas A&M Generative AI Literacy Initiative."
+authors:
+  - family-names: Ekin
+    given-names: Sabit
+    affiliation: Texas A&M University
+  - name: "AI Knowledge Hub contributors"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/tamu-genai-literacy/ai-knowledge-hub"
+url: "https://tamu-genai-literacy.github.io/ai-knowledge-hub/"
+keywords:
+  - generative AI
+  - AI literacy
+  - education
+  - open educational resources

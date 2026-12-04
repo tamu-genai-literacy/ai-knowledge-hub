@@ -1,0 +1,54 @@
+name: Draft AI summaries
+
+# Drafts summaries for resources that have none and opens a pull request.
+# Nothing is published until a person reviews and merges it.
+on:
+  schedule:
+    - cron: "0 14 1 * *" # 1st of each month
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: How many resources to summarize
+        default: "10"
+
+permissions: {}
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Draft summaries
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          LIMIT: ${{ inputs.limit || '10' }}
+        run: node scripts/ai-summaries.mjs --limit "$LIMIT"
+      - name: Open a pull request for review
+        env:
+          BRANCH: ai-summaries/${{ github.run_id }}
+        run: |
+          if git diff --quiet -- data/resources; then
+            echo "No new summaries."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add data/resources
+          count=$(git diff --cached --name-only | wc -l | tr -d ' ')
+          git commit -m "Draft AI summaries for $count resources"
+          git push origin "$BRANCH"
+          # shellcheck disable=SC2016 # backticks are Markdown, not command substitution
+          printf 'AI-drafted summaries for %s resources. Every drafted field is listed in `ai_generated`, so the site labels it **AI-written**.\n\n**Before merging:** open each link, check the summary, prerequisites, time and difficulty against the source, and edit or delete anything wrong.\n' "$count" > body.md
+          gh pr create --head "$BRANCH" --base main --title "Review AI summaries ($count)" --body-file body.md --label ai-summary
+          gh workflow run ci.yml --ref "$BRANCH"

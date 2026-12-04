@@ -1,0 +1,20 @@
+name: Report a problem
+description: A broken link, wrong information, or something on the site that does not work.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: Include the resource title or page address if it is about a specific entry.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: "Safari 19, iPhone"

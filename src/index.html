@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to resources</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./" aria-label="{{title}} home">
+        <img src="assets/favicon.svg" alt="" width="32" height="32">
+        <span>
+          <strong>{{title}}</strong>
+          <small>{{initiative}}</small>
+        </span>
+      </a>
+      <nav class="topbar-actions" aria-label="Main">
+        <a class="navlink" href="./" aria-current="page">Browse</a>
+        <a class="navlink" href="explore.html">Explore</a>
+        <a class="btn btn-ghost" data-suggest href="#" target="_blank" rel="noopener">Suggest a resource</a>
+        <button class="btn btn-icon" data-theme-toggle type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Learn generative AI from the best material on the web.</h1>
+        <p class="lede" id="lede">{{description}}</p>
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M10 3a7 7 0 0 1 5.6 11.2l4.6 4.6-1.4 1.4-4.6-4.6A7 7 0 1 1 10 3Zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/></svg>
+          <input id="q" type="search" placeholder="Search titles, topics, sources…" autocomplete="off" aria-label="Search resources">
+          <kbd>/</kbd>
+        </label>
+      </div>
+    </section>
+
+    <section class="wrap controls" aria-label="Filters">
+      <div class="chips" id="topics" role="group" aria-label="Topics"></div>
+      <div class="filter-row">
+        <div class="filter-group">
+          <div class="seg" id="types" role="group" aria-label="Resource type"></div>
+          <div class="seg" id="levels" role="group" aria-label="Difficulty"></div>
+        </div>
+        <label class="sort">Sort
+          <select id="sort">
+            <option value="topic">By topic</option>
+            <option value="new">Newest</option>
+            <option value="az">A–Z</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="wrap" id="results" aria-live="polite">
+      <p class="status" id="status">Loading resources…</p>
+      <div id="list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>{{title}} is part of the {{initiative}}, curated by {{curator}}, {{institution}}.
+        The first version was built by <a data-repo-link="CONTRIBUTORS.md" href="#">student contributors</a>.</p>
+      <p>Summaries marked <span class="ai-badge">AI-written</span> were drafted by a language model. New drafts are reviewed by a person before they are published.
+        Links open the original sources, which belong to their authors.</p>
+      <p><a data-repo-link href="#">Source on GitHub</a> · Code: MIT · Resource data: CC BY 4.0</p>
+    </div>
+  </footer>
+
+  <script src="assets/common.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
