@@ -5,5 +5,16 @@
   "topics": [
     "Deep Learning"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A free online deep learning textbook by Goodfellow, Bengio, and Courville that provides a comprehensive introduction to the field.",
+  "prerequisites": "Basic calculus, linear algebra, probability, and programming (Python) knowledge",
+  "estimated_time": "Self-paced (several weeks to months depending on depth)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }
