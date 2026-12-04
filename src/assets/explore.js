@@ -387,7 +387,7 @@
     var dlg = $('preview');
     dlg.setAttribute('data-type', r.type);
     var top = [el('span', { class: 'type' }, [H.icon(r.type), r.type])];
-    if (r.difficulty) top.push(el('span', { class: 'level level-' + r.difficulty, text: H.LEVELS[r.difficulty] }));
+    if (r.difficulty) top.push(H.levelBadge(r));
     top.push(el('span', { class: 'domain', text: H.domain(r.url) }));
     top.push(el('button', { class: 'btn btn-icon preview-close', type: 'button', 'aria-label': 'Close preview', on: { click: function () { dlg.close(); } } }, [
       svgIcon('M6 6l12 12M18 6L6 18')
