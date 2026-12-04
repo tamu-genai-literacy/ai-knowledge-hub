@@ -1,0 +1,14 @@
+{
+  "title": "Neural Networks (playlist) by Serrano Academy",
+  "url": "https://www.youtube.com/playlist?list=PLs8w1Cdi-zvavXlPXEAsWIh4Cgh83pZPO",
+  "type": "Video",
+  "topics": [
+    "Neural Networks"
+  ],
+  "summary": "Friendly, picture-first explanations of neural networks and how they train.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

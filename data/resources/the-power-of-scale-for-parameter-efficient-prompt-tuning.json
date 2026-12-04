@@ -1,0 +1,14 @@
+{
+  "title": "The power of scale for parameter-efficient prompt tuning",
+  "url": "https://arxiv.org/abs/2104.08691",
+  "type": "Paper",
+  "topics": [
+    "Fine-tuning"
+  ],
+  "summary": "Learn a few \"soft prompt\" vectors and keep the model frozen.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

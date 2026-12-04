@@ -1,0 +1,14 @@
+{
+  "title": "MIT 6.S191: Introduction to Deep Learning",
+  "url": "https://introtodeeplearning.com/",
+  "type": "Course",
+  "topics": [
+    "Deep Learning"
+  ],
+  "summary": "Lectures and labs from MIT's short deep-learning course.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Build Long-Context AI Apps with Jamba by DeepLearning.AI with AI21 Labs",
+  "url": "https://www.deeplearning.ai/courses/build-long-context-ai-apps-with-jamba",
+  "type": "Course",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "Short course on a hybrid transformer and state-space model for long inputs.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

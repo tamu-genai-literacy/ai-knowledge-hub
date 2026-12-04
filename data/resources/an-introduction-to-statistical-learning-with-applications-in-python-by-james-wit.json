@@ -1,0 +1,14 @@
+{
+  "title": "An Introduction to Statistical Learning, with Applications in Python by James, Witten, Hastie, Tibshirani & Taylor",
+  "url": "https://www.statlearning.com/",
+  "type": "Book",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Gentle, practical statistical learning with Python labs; free PDF.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

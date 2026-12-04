@@ -1,0 +1,14 @@
+{
+  "title": "Machine Learning Refined (2nd ed.) by Watt, Borhani & Katsaggelos",
+  "url": "https://github.com/neonwatty/machine-learning-refined",
+  "type": "Book",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Course book. Machine learning from optimization up, with Python notebooks (link: the book's code repository).",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

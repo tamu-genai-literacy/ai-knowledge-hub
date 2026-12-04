@@ -1,0 +1,14 @@
+{
+  "title": "Neural Network Playground by Chris Deotte",
+  "url": "https://www.ccom.ucsd.edu/~cdeotte/programs/neuralnetwork.html",
+  "type": "Tool",
+  "topics": [
+    "Neural Networks"
+  ],
+  "summary": "Click points and watch a one-hidden-layer network combine straight boundaries into curved ones.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

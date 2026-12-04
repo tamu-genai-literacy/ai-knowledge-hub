@@ -1,0 +1,15 @@
+{
+  "title": "Let's build GPT: from scratch, in code, spelled out by Andrej Karpathy",
+  "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+  "type": "Video",
+  "topics": [
+    "LLMs",
+    "Transformers"
+  ],
+  "summary": "Two hours of writing a small GPT in PyTorch, line by line.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

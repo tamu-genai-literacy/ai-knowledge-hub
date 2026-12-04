@@ -1,0 +1,14 @@
+{
+  "title": "A Machine Learning Playground by Scienxlab",
+  "url": "https://playground.scienxlab.org/",
+  "type": "Tool",
+  "topics": [
+    "Neural Networks"
+  ],
+  "summary": "An extended TensorFlow Playground with regression and a choice of loss functions.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

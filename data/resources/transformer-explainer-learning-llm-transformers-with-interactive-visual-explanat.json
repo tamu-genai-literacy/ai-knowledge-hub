@@ -1,0 +1,14 @@
+{
+  "title": "Transformer Explainer: learning LLM transformers with interactive visual explanation and experimentation",
+  "url": "https://arxiv.org/abs/2408.04619",
+  "type": "Paper",
+  "topics": [
+    "Transformers"
+  ],
+  "summary": "The paper behind the Transformer Explainer tool.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

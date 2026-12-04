@@ -1,0 +1,14 @@
+{
+  "title": "Interactive t-SNE online by JEFworks Lab",
+  "url": "https://jefworks.github.io/tsne-online/",
+  "type": "Tool",
+  "topics": [
+    "Unsupervised"
+  ],
+  "summary": "Run t-SNE on example or pasted data and see how perplexity and other settings change the picture.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

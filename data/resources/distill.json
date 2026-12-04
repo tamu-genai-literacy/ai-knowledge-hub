@@ -1,0 +1,15 @@
+{
+  "title": "Distill",
+  "url": "https://distill.pub/",
+  "type": "Site",
+  "topics": [
+    "People to Follow",
+    "Deep Learning"
+  ],
+  "summary": "Interactive research articles on how neural networks work (archive).",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

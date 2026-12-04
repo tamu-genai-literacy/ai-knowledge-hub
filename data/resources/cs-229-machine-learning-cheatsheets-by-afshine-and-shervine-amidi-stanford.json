@@ -1,0 +1,14 @@
+{
+  "title": "CS 229 Machine Learning cheatsheets by Afshine and Shervine Amidi, Stanford",
+  "url": "https://stanford.edu/~shervine/teaching/cs-229/",
+  "type": "Notes",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Supervised and unsupervised learning, deep learning, and tips on metrics and model selection, plus refreshers on probability and statistics and on linear algebra and calculus.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

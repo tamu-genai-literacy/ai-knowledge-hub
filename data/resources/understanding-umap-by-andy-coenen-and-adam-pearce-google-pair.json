@@ -1,0 +1,14 @@
+{
+  "title": "Understanding UMAP by Andy Coenen and Adam Pearce, Google PAIR",
+  "url": "https://pair-code.github.io/understanding-umap/",
+  "type": "Tool",
+  "topics": [
+    "Unsupervised"
+  ],
+  "summary": "An interactive article on how UMAP works, how its settings matter and how it compares with t-SNE.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

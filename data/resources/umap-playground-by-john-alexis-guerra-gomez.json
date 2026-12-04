@@ -1,0 +1,14 @@
+{
+  "title": "UMAP Playground by John Alexis Guerra Gómez",
+  "url": "https://johnguerra.co/viz/umapPlayground/",
+  "type": "Tool",
+  "topics": [
+    "Unsupervised"
+  ],
+  "summary": "Load your own table of data and run UMAP on it live in the browser.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

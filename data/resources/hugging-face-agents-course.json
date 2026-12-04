@@ -1,0 +1,14 @@
+{
+  "title": "Hugging Face Agents Course",
+  "url": "https://huggingface.co/learn/agents-course",
+  "type": "Course",
+  "topics": [
+    "Agentic AI"
+  ],
+  "summary": "Free course on how agents work and how to build them with several frameworks.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

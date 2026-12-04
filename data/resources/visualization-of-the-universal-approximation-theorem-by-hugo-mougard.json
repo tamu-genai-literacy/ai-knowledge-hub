@@ -1,0 +1,14 @@
+{
+  "title": "Visualization of the universal approximation theorem by Hugo Mougard",
+  "url": "https://www.youtube.com/watch?v=Ln8pV1AXAgQ",
+  "type": "Video",
+  "topics": [
+    "Neural Networks"
+  ],
+  "summary": "A short animation of the universal approximation theorem at work.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

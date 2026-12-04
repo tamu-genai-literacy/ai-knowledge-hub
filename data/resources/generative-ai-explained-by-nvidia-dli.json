@@ -1,0 +1,14 @@
+{
+  "title": "Generative AI Explained by NVIDIA DLI",
+  "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-07+V1",
+  "type": "Course",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "A short, non-technical overview of generative AI.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

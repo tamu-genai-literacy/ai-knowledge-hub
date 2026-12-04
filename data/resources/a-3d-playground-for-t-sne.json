@@ -1,0 +1,14 @@
+{
+  "title": "A 3D playground for t-SNE",
+  "url": "https://wedadanbtawi95.github.io/tsne/",
+  "type": "Tool",
+  "topics": [
+    "Unsupervised"
+  ],
+  "summary": "Run t-SNE on 3D shapes such as a sphere, a torus or linked rings, and change perplexity and step size.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

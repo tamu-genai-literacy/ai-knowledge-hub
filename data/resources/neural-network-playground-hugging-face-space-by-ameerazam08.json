@@ -1,0 +1,15 @@
+{
+  "title": "Neural Network Playground (Hugging Face Space) by ameerazam08",
+  "url": "https://huggingface.co/spaces/ameerazam08/neural-network-playground",
+  "type": "Tool",
+  "topics": [
+    "Neural Networks",
+    "Hugging Face/Gradio"
+  ],
+  "summary": "Build a network by dragging in layers, change the settings and watch data flow forward and gradients flow back.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

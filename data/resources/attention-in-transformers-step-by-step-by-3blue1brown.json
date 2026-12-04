@@ -1,0 +1,14 @@
+{
+  "title": "Attention in transformers, step-by-step by 3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+  "type": "Video",
+  "topics": [
+    "Transformers"
+  ],
+  "summary": "Queries, keys and values, drawn out.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

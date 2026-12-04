@@ -1,0 +1,14 @@
+{
+  "title": "Build a Large Language Model (From Scratch) by S. Raschka",
+  "url": "https://www.manning.com/books/build-a-large-language-model-from-scratch",
+  "type": "Book",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "Write a GPT-like model in PyTorch, chapter by chapter.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

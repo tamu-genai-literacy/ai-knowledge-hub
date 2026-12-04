@@ -1,0 +1,14 @@
+{
+  "title": "Introduction to Machine Learning (I2ML) by LMU Munich",
+  "url": "https://slds-lmu.github.io/i2ml/",
+  "type": "Notes",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Free course with slides, videos and exercises on the core ideas of supervised learning.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

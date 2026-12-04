@@ -1,0 +1,14 @@
+{
+  "title": "Large language models explained briefly by 3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+  "type": "Video",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "An eight-minute overview of what an LLM is and how it is trained.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

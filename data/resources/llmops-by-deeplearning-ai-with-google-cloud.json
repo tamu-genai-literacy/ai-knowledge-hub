@@ -1,0 +1,15 @@
+{
+  "title": "LLMOps by DeepLearning.AI with Google Cloud",
+  "url": "https://www.deeplearning.ai/courses/llmops",
+  "type": "Course",
+  "topics": [
+    "LLMs",
+    "Tools & Platforms"
+  ],
+  "summary": "Short course on pipelines for tuning, deploying and monitoring LLMs.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

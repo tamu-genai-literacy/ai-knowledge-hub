@@ -1,0 +1,14 @@
+{
+  "title": "Reinforcement Learning from Human Feedback by DeepLearning.AI with Google Cloud",
+  "url": "https://www.deeplearning.ai/courses/reinforcement-learning-from-human-feedback",
+  "type": "Course",
+  "topics": [
+    "RLHF"
+  ],
+  "summary": "Short course on preference data, reward models and tuning an LLM with RLHF.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "LLM Agents Hackathon by Berkeley RDI",
+  "url": "https://rdi.berkeley.edu/llm-agents-hackathon/",
+  "type": "Notes",
+  "topics": [
+    "Agentic AI"
+  ],
+  "summary": "The hackathon that ran with the MOOC, with project tracks and resources.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

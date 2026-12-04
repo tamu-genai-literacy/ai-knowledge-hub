@@ -1,0 +1,14 @@
+{
+  "title": "Building AI Applications with Haystack by DeepLearning.AI with deepset",
+  "url": "https://www.deeplearning.ai/courses/building-ai-applications-with-haystack",
+  "type": "Course",
+  "topics": [
+    "RAG"
+  ],
+  "summary": "Short course on pipelines and agents in the Haystack framework.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

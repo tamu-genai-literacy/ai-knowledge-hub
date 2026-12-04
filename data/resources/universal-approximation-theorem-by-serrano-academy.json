@@ -1,0 +1,14 @@
+{
+  "title": "Universal approximation theorem by Serrano Academy",
+  "url": "https://www.youtube.com/watch?v=wen3221_3gU",
+  "type": "Video",
+  "topics": [
+    "Neural Networks"
+  ],
+  "summary": "Why one hidden layer with enough neurons can approximate any continuous function.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

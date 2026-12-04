@@ -1,0 +1,14 @@
+{
+  "title": "Mathematics for Machine Learning by Deisenroth, Faisal & Ong",
+  "url": "https://mml-book.github.io/",
+  "type": "Book",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "The linear algebra, calculus and probability behind ML; free PDF.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

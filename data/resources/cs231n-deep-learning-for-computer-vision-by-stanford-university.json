@@ -1,0 +1,14 @@
+{
+  "title": "CS231n: Deep Learning for Computer Vision by Stanford University",
+  "url": "https://cs231n.stanford.edu/",
+  "type": "Notes",
+  "topics": [
+    "Deep Learning"
+  ],
+  "summary": "Stanford's course on convolutional networks and vision, with well-known notes.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

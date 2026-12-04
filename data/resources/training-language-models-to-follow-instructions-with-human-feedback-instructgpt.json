@@ -1,0 +1,15 @@
+{
+  "title": "Training language models to follow instructions with human feedback (InstructGPT)",
+  "url": "https://arxiv.org/abs/2203.02155",
+  "type": "Paper",
+  "topics": [
+    "RLHF",
+    "Fine-tuning"
+  ],
+  "summary": "The RLHF recipe behind ChatGPT: demonstrations, a reward model, then PPO.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

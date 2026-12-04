@@ -1,0 +1,15 @@
+{
+  "title": "CS 221 Artificial Intelligence cheatsheets by Afshine and Shervine Amidi, Stanford",
+  "url": "https://stanford.edu/~shervine/teaching/cs-221/",
+  "type": "Notes",
+  "topics": [
+    "Machine Learning",
+    "Reinforcement Learning"
+  ],
+  "summary": "Reflex models, search and Markov decision processes, constraint satisfaction and Bayesian networks, and logic.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

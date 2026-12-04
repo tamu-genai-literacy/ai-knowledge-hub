@@ -1,0 +1,14 @@
+{
+  "title": "Generative Adversarial Networks (GANs) Specialization by DeepLearning.AI",
+  "url": "https://www.deeplearning.ai/specializations/generative-adversarial-networks-gans",
+  "type": "Course",
+  "topics": [
+    "GANs"
+  ],
+  "summary": "A three-course series on building and training GANs.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

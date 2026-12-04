@@ -1,0 +1,14 @@
+{
+  "title": "MNIST digit recognizer by Chris Deotte",
+  "url": "https://www.ccom.ucsd.edu/~cdeotte/programs/MNIST.html",
+  "type": "Tool",
+  "topics": [
+    "Neural Networks"
+  ],
+  "summary": "Draw a digit and watch a trained network classify it.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

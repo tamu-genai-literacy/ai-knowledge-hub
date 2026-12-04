@@ -1,0 +1,14 @@
+{
+  "title": "Ollama",
+  "url": "https://ollama.com/",
+  "type": "Platform",
+  "topics": [
+    "Tools & Platforms"
+  ],
+  "summary": "Download and run open models from the command line.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

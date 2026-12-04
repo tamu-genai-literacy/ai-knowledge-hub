@@ -1,0 +1,14 @@
+{
+  "title": "Multimodal RAG: Chat with Videos by DeepLearning.AI with Intel",
+  "url": "https://www.deeplearning.ai/courses/multimodal-rag-chat-with-videos",
+  "type": "Course",
+  "topics": [
+    "RAG"
+  ],
+  "summary": "Short course on retrieval over video frames and transcripts.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

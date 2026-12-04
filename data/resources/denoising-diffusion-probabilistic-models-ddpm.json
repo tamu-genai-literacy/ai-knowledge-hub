@@ -1,0 +1,14 @@
+{
+  "title": "Denoising diffusion probabilistic models (DDPM)",
+  "url": "https://arxiv.org/abs/2006.11239",
+  "type": "Paper",
+  "topics": [
+    "Diffusion Models"
+  ],
+  "summary": "The simpler training recipe that made diffusion models practical.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

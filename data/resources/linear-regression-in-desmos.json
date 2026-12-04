@@ -1,0 +1,14 @@
+{
+  "title": "Linear regression in Desmos",
+  "url": "https://www.desmos.com/calculator/pkxnkzztei",
+  "type": "Tool",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Type your own data into the table and Desmos fits the least-squares line y = mx + b.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

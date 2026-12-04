@@ -1,0 +1,15 @@
+{
+  "title": "Lil'Log",
+  "url": "https://lilianweng.github.io/",
+  "type": "Site",
+  "topics": [
+    "People to Follow",
+    "LLMs"
+  ],
+  "summary": "Thorough survey posts on agents, diffusion, RLHF and more.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Red Teaming LLM Applications by DeepLearning.AI with Giskard",
+  "url": "https://www.deeplearning.ai/courses/red-teaming-llm-applications",
+  "type": "Course",
+  "topics": [
+    "AI Safety & Society"
+  ],
+  "summary": "Short course on finding the ways an LLM application can be made to fail.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

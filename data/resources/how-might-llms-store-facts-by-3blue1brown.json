@@ -1,0 +1,14 @@
+{
+  "title": "How might LLMs store facts by 3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8",
+  "type": "Video",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "What the feed-forward layers of a transformer may be doing.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

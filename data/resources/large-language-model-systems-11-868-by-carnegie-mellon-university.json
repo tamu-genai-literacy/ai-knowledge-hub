@@ -1,0 +1,15 @@
+{
+  "title": "Large Language Model Systems (11-868) by Carnegie Mellon University",
+  "url": "https://llmsystem.github.io/llmsystem2025spring/docs/Syllabus/",
+  "type": "Notes",
+  "topics": [
+    "LLMs",
+    "NN Scaling Laws"
+  ],
+  "summary": "A course on the systems side of LLMs: GPUs, distributed training and fast inference.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

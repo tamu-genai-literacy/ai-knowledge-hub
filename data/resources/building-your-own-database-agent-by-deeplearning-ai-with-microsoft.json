@@ -1,0 +1,14 @@
+{
+  "title": "Building Your Own Database Agent by DeepLearning.AI with Microsoft",
+  "url": "https://www.deeplearning.ai/courses/building-your-own-database-agent",
+  "type": "Course",
+  "topics": [
+    "Agentic AI"
+  ],
+  "summary": "Short course on an agent that answers questions by querying tables.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

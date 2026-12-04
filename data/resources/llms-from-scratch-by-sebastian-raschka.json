@@ -1,0 +1,14 @@
+{
+  "title": "LLMs from scratch by Sebastian Raschka",
+  "url": "https://github.com/rasbt/LLMs-from-scratch",
+  "type": "Repository",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "Code notebooks for building, pretraining and fine-tuning a GPT-like model step by step.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

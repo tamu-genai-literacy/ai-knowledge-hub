@@ -1,0 +1,14 @@
+{
+  "title": "Neural Network Simulator by MLaddict",
+  "url": "https://www.mladdict.com/neural-network-simulator",
+  "type": "Tool",
+  "topics": [
+    "Neural Networks"
+  ],
+  "summary": "A small feed-forward network trained by backpropagation in your browser.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

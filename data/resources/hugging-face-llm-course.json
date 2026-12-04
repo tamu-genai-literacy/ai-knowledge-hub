@@ -1,0 +1,15 @@
+{
+  "title": "Hugging Face LLM Course",
+  "url": "https://huggingface.co/learn/llm-course",
+  "type": "Course",
+  "topics": [
+    "LLMs",
+    "Hugging Face/Gradio"
+  ],
+  "summary": "Free course on using, fine-tuning and sharing transformer models with the Hugging Face libraries.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

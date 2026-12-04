@@ -1,0 +1,14 @@
+{
+  "title": "Kaggle Learn",
+  "url": "https://www.kaggle.com/learn",
+  "type": "Course",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Short, free lessons on Python, machine learning and deep learning, in notebooks.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

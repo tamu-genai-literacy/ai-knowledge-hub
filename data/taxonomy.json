@@ -3,8 +3,28 @@
     "id": "foundations",
     "label": "Foundations",
     "color": "#7ab8e8",
-    "description": "How neural networks learn, core study material, and the ideas deep learning grew from.",
+    "description": "Machine learning basics, how neural networks learn, core study material, and the ideas deep learning grew from.",
     "children": [
+      {
+        "id": "machine-learning",
+        "label": "Machine Learning",
+        "children": [
+          {
+            "id": "ml-basics",
+            "label": "Learn the Basics",
+            "tags": [
+              "Machine Learning"
+            ]
+          },
+          {
+            "id": "clustering",
+            "label": "Clustering & Dimensionality Reduction",
+            "tags": [
+              "Unsupervised"
+            ]
+          }
+        ]
+      },
       {
         "id": "neural-networks",
         "label": "Neural Networks",
@@ -78,6 +98,13 @@
         "label": "Learning Approaches",
         "children": [
           {
+            "id": "reinforcement-learning",
+            "label": "Reinforcement Learning",
+            "tags": [
+              "Reinforcement Learning"
+            ]
+          },
+          {
             "id": "energy-based",
             "label": "Energy-Based Learning",
             "titles": [
@@ -125,7 +152,10 @@
             "id": "diffusion",
             "label": "Diffusion",
             "tags": [
-              "Unsupervised"
+              "Diffusion Models"
+            ],
+            "titles": [
+              "Deep Unsupervised Learning using Nonequilibrium Thermodynamics"
             ]
           },
           {
@@ -201,6 +231,13 @@
             ]
           },
           {
+            "id": "fine-tuning",
+            "label": "Fine-tuning & PEFT",
+            "tags": [
+              "Fine-tuning"
+            ]
+          },
+          {
             "id": "rlhf",
             "label": "RLHF & Preference Learning",
             "tags": [
@@ -212,6 +249,9 @@
             "label": "Safety",
             "titles": [
               "Best-of-N Jailbreaking"
+            ],
+            "tags": [
+              "AI Safety & Society"
             ]
           }
         ]
@@ -324,7 +364,8 @@
           "VSCode",
           "replit",
           "Github",
-          "Tensorflow"
+          "Tensorflow",
+          "Kaggle"
         ]
       },
       {
@@ -346,7 +387,8 @@
             "titles": [
               "LM Studio",
               "AnythingLLM",
-              "Open WebUI"
+              "Open WebUI",
+              "Ollama"
             ]
           }
         ]
@@ -361,6 +403,24 @@
         ],
         "tags": [
           "Platforms/Tools"
+        ]
+      },
+      {
+        "id": "datasets-papers",
+        "label": "Datasets & Papers",
+        "titles": [
+          "Hugging Face Datasets",
+          "UCI Machine Learning Repository",
+          "Kaggle Datasets",
+          "Hugging Face Papers",
+          "arXiv: machine learning, recent"
+        ]
+      },
+      {
+        "id": "more-tools",
+        "label": "More Tools",
+        "tags": [
+          "Tools & Platforms"
         ]
       }
     ]
@@ -389,7 +449,27 @@
           "StatQuest",
           "Serrano Academy",
           "AI Search",
-          "Jay Alammar"
+          "Jay Alammar",
+          "sentdex",
+          "Welch Labs",
+          "Stanford Online"
+        ]
+      },
+      {
+        "id": "blogs",
+        "label": "Blogs & Newsletters",
+        "tags": [
+          "People to Follow"
+        ],
+        "titles": [
+          "Ahead of AI (newsletter)",
+          "Lil'Log",
+          "Chip Huyen's blog",
+          "Simon Willison's weblog",
+          "The Batch",
+          "Distill",
+          "Polo Club of Data Science",
+          "Epoch AI"
         ]
       }
     ]

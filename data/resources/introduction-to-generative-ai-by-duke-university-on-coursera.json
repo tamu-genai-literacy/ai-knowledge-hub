@@ -1,0 +1,15 @@
+{
+  "title": "Introduction to Generative AI by Duke University on Coursera",
+  "url": "https://www.coursera.org/learn/intro-gen-ai",
+  "type": "Course",
+  "topics": [
+    "LLMs",
+    "AI Safety & Society"
+  ],
+  "summary": "An introduction to generative AI and its uses.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

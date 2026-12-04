@@ -1,0 +1,14 @@
+{
+  "title": "QLoRA: efficient finetuning of quantized LLMs",
+  "url": "https://arxiv.org/abs/2305.14314",
+  "type": "Paper",
+  "topics": [
+    "Fine-tuning"
+  ],
+  "summary": "LoRA on a 4-bit model, so large models fit on one GPU.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

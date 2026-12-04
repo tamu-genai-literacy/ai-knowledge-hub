@@ -1,0 +1,14 @@
+{
+  "title": "Federated Learning by DeepLearning.AI with Flower",
+  "url": "https://www.deeplearning.ai/courses/intro-to-federated-learning",
+  "type": "Course",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Short course on training models across devices without moving the data.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

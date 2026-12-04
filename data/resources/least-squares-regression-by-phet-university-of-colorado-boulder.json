@@ -1,0 +1,14 @@
+{
+  "title": "Least-Squares Regression by PhET, University of Colorado Boulder",
+  "url": "https://phet.colorado.edu/sims/html/least-squares-regression/latest/least-squares-regression_all.html",
+  "type": "Tool",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Guess a best-fit line, then compare it with the least-squares line and its residuals.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

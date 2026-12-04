@@ -1,0 +1,15 @@
+{
+  "title": "GPT in 60 lines of NumPy by Jay Mody",
+  "url": "https://jaykmody.com/blog/gpt-from-scratch/",
+  "type": "Article",
+  "topics": [
+    "LLMs",
+    "Transformers"
+  ],
+  "summary": "A complete GPT-2 forward pass in plain NumPy, explained line by line.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

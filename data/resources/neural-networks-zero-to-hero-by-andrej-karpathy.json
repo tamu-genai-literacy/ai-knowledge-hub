@@ -1,0 +1,15 @@
+{
+  "title": "Neural Networks: Zero to Hero by Andrej Karpathy",
+  "url": "https://karpathy.ai/zero-to-hero.html",
+  "type": "Video",
+  "topics": [
+    "Neural Networks",
+    "LLMs"
+  ],
+  "summary": "Build backpropagation, a character-level language model and finally GPT from scratch in Python.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

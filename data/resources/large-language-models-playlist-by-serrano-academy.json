@@ -1,0 +1,14 @@
+{
+  "title": "Large Language Models (playlist) by Serrano Academy",
+  "url": "https://www.youtube.com/playlist?list=PLs8w1Cdi-zva4fwKkl9EK13siFvL9Wewf",
+  "type": "Video",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "Attention, transformers and LLMs explained with simple pictures.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

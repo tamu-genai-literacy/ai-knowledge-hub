@@ -1,0 +1,15 @@
+{
+  "title": "Generative AI with Large Language Models by DeepLearning.AI and AWS on Coursera",
+  "url": "https://www.coursera.org/learn/generative-ai-with-llms",
+  "type": "Course",
+  "topics": [
+    "LLMs",
+    "Fine-tuning"
+  ],
+  "summary": "The LLM lifecycle: pretraining, fine-tuning, RLHF and deployment.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

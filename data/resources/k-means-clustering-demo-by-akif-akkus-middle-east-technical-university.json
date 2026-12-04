@@ -1,0 +1,14 @@
+{
+  "title": "k-means clustering demo by Akif Akkus, Middle East Technical University",
+  "url": "https://user.ceng.metu.edu.tr/~akifakkus/courses/ceng574/k-means/",
+  "type": "Tool",
+  "topics": [
+    "Unsupervised"
+  ],
+  "summary": "Draw your own 2D points, choose the number of clusters and iterate k-means step by step.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}
