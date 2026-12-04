@@ -5,5 +5,16 @@
   "topics": [
     "Unsupervised"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A 2015 arXiv paper introducing a diffusion-based framework for training deep generative models that are both flexible and computationally tractable.",
+  "prerequisites": "Basic knowledge of probability theory, machine learning, and deep learning; familiarity with probability distributions and gradient-based optimization.",
+  "estimated_time": "Self-paced (≈ 2–3 hours to read and understand core ideas).",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

@@ -5,5 +5,16 @@
   "topics": [
     "Deep Learning"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A practical O'Reilly book that teaches machine learning engineers and data scientists to build generative deep learning models using TensorFlow and Keras, covering VAEs, GANs, Transformers, diffusion models, and more.",
+  "prerequisites": "Basic knowledge of Python, linear algebra, and fundamental deep learning concepts (neural networks, backpropagation).",
+  "estimated_time": "Self-paced; about 10–15 hours",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

@@ -5,6 +5,15 @@
   "topics": [
     "General"
   ],
+  "difficulty": "advanced",
   "summary": "NVIDIA's open, high-performance models for agentic AI.",
-  "added": "2025-12-12"
+  "prerequisites": "Python, LLM fine-tuning/serving basics; GPU access needed for training and large models.",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-12",
+  "ai_generated": [
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

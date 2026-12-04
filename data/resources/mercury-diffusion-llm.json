@@ -5,6 +5,15 @@
   "topics": [
     "General"
   ],
+  "difficulty": "beginner",
   "summary": "Diffusion LLM. Blazing fast results.",
-  "added": "2025-12-09"
+  "prerequisites": "None",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-09",
+  "ai_generated": [
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }
