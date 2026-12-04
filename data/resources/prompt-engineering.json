@@ -5,5 +5,16 @@
   "topics": [
     "Prompt Engineering"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A YouTube channel by an ML practitioner covering new AI models and LLM techniques, often with hands-on tests. Recent videos discuss model releases, AI agents and coding agents, context handling, and building AI evaluations.",
+  "prerequisites": "Familiarity with LLMs and chatbots.",
+  "estimated_time": "10–20 minute videos; self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

@@ -8,7 +8,12 @@
   ],
   "difficulty": "beginner",
   "summary": "A visual, step-by-step walk-through of how GPT-2 generates text, from self-attention to decoder-only Transformer blocks.",
-  "prerequisites": "Basic idea of neural networks",
-  "estimated_time": "45 minutes",
-  "added": "2026-12-04"
+  "prerequisites": "Basic neural networks; reading The Illustrated Transformer first is recommended.",
+  "estimated_time": "About 1 hour",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "prerequisites",
+    "estimated_time"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

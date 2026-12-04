@@ -5,5 +5,16 @@
   "topics": [
     "Transformers"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A survey paper that offers a practical guide for using large language models (LLMs) like ChatGPT, covering model fundamentals, data considerations, task-specific use and non-use cases, and deployment factors such as bias, cost, and latency.",
+  "prerequisites": "Basic familiarity with NLP concepts and machine learning fundamentals",
+  "estimated_time": "Self-paced (approximately 2–3 hours to read)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

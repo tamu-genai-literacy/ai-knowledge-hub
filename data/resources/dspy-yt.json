@@ -5,5 +5,16 @@
   "topics": [
     "DSPy"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A Berkeley CS294-196 Fall 2024 lecture video introducing LLM agents and the Compound AI System & DSPy framework, presented by Omar Khatri on the Berkeley RDI YouTube channel.",
+  "prerequisites": "Familiarity with large language models and basic Python programming",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

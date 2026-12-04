@@ -5,5 +5,16 @@
   "topics": [
     "Transformers"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A web tool from OpenAI that shows how a piece of text is split into tokens, the units language models process. Helps learners see why token counts differ from word counts; OpenAI's help article gives a rule of thumb of about 4 characters per token in English.",
+  "prerequisites": "None",
+  "estimated_time": "About 15 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

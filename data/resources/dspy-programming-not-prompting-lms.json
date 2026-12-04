@@ -5,5 +5,16 @@
   "topics": [
     "DSPy"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "DSPy is a declarative framework that lets you build AI software using structured Python code instead of brittle prompts, enabling modular, maintainable, and portable AI pipelines.",
+  "prerequisites": "Familiarity with Python programming and basic concepts of large language models",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

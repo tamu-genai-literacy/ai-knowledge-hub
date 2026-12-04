@@ -5,5 +5,16 @@
   "topics": [
     "Transformers"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "Interactive 3D animated visualization of a GPT-style language model running inference, with a guided walkthrough. The main example is a tiny model from Andrej Karpathy's minGPT that sorts a short list of letters.",
+  "prerequisites": "Basic neural network concepts such as layers and matrix multiplication",
+  "estimated_time": "About 1 hour",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

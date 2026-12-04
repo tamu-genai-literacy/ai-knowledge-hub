@@ -6,5 +6,16 @@
     "Agentic AI",
     "Prompt Engineering"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A research paper introducing ReAct, a framework that synergizes reasoning and acting in large language models by interleaving reasoning traces with external actions.",
+  "prerequisites": "Basic familiarity with large language models and prompting techniques.",
+  "estimated_time": "Self-paced (reading the paper takes ~30–45 minutes).",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

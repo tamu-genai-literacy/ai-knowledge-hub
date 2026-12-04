@@ -6,5 +6,16 @@
     "Prompt Engineering",
     "LLMs"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A research paper introducing PAL (Program-aided Language models), which uses LLMs to generate executable code for reasoning tasks while delegating solution execution to a runtime interpreter.",
+  "prerequisites": "Basic familiarity with large language models and programming concepts.",
+  "estimated_time": "30 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }
