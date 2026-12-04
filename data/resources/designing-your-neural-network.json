@@ -5,5 +5,16 @@
   "topics": [
     "Neural Networks"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A Towards Data Science article that explains the geometric foundations of neural networks, focusing on dot products, projections, and intuitive insights, while also featuring a curated selection of recent AI-related editor's picks.",
+  "prerequisites": "Basic linear algebra and familiarity with neural network concepts",
+  "estimated_time": "12 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

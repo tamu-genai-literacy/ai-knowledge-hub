@@ -5,5 +5,16 @@
   "topics": [
     "Neural Networks"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "An interactive web-based TensorFlow Playground that lets you experiment with neural network architectures, visualize how they learn, and see the effects of weights, activation functions, and data.",
+  "prerequisites": "None",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

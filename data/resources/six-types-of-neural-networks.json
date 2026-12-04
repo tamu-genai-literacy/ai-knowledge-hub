@@ -5,5 +5,16 @@
   "topics": [
     "Neural Networks"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "An article that explains six common types of neural networks and their key characteristics.",
+  "prerequisites": "Basic understanding of machine learning concepts and mathematics (linear algebra, calculus)",
+  "estimated_time": "15 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
