@@ -19,7 +19,6 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-      actions: write
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -49,6 +48,5 @@ jobs:
           git commit -m "Draft AI summaries for $count resources"
           git push origin "$BRANCH"
           # shellcheck disable=SC2016 # backticks are Markdown, not command substitution
-          printf 'AI-drafted summaries for %s resources. Every drafted field is listed in `ai_generated`, so the site labels it **AI-written**.\n\n**Before merging:** open each link, check the summary, prerequisites, time and difficulty against the source, and edit or delete anything wrong.\n' "$count" > body.md
+          printf 'AI-drafted summaries for %s resources. Every drafted field is listed in `ai_generated`, so the site labels it **AI-written**.\n\n**Before merging:** click **Approve and run workflows** below so the checks run. Then open each link, check the summary, prerequisites, time and difficulty against the source, and edit or delete anything wrong.\n' "$count" > body.md
           gh pr create --head "$BRANCH" --base main --title "Review AI summaries ($count)" --body-file body.md --label ai-summary
-          gh workflow run ci.yml --ref "$BRANCH"

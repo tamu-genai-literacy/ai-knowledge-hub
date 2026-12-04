@@ -3,7 +3,12 @@
 All notable changes are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and versions follow [Semantic Versioning](https://semver.org/).
 
-## [1.0.0] - unreleased
+## [Unreleased]
+
+### Changed
+- The suggestion and AI-summary bots no longer start a separate check run; maintainers click **Approve and run workflows** on bot pull requests instead (documented in `docs/maintaining.md`).
+
+## [1.0.0] - 2026-12-04
 
 ### Added
 - Static site for GitHub Pages: Browse (search; topic, type and difficulty filters; sorting) and Explore (bubble map).

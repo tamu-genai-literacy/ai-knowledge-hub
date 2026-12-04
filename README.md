@@ -69,7 +69,8 @@ You need a GitHub account. No server, database or paid plan is required.
    GitHub Pages requires. Any name works; the site address will be `https://<you>.github.io/<name>/`.
 2. In the new repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
 3. Open **Settings → Actions → General**. Under *Workflow permissions*, tick
-   **Allow GitHub Actions to create and approve pull requests**. The suggestion form needs this.
+   **Allow GitHub Actions to create and approve pull requests**. The suggestion form needs this. If the repository
+   belongs to an organization, tick the same box in the organization's settings first.
 4. Edit [`site.config.json`](site.config.json) to set your title, initiative, curator and institution. Then replace
    `tamu-genai-literacy/ai-knowledge-hub` with your own `owner/repository` in `README.md`, `CITATION.cff`, `data/LICENSE.md`
    and `.github/ISSUE_TEMPLATE/config.yml`, and put your username in `.github/CODEOWNERS`.
