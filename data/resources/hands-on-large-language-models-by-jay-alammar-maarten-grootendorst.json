@@ -3,7 +3,8 @@
   "url": "https://learning.oreilly.com/library/view/hands-on-large-language/9781098150952/",
   "type": "Book",
   "topics": [
-    "General"
+    "LLMs",
+    "Transformers"
   ],
   "added": "2025-12-08"
 }

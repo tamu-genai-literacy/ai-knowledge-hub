@@ -3,7 +3,8 @@
   "url": "https://chat.inceptionlabs.ai/",
   "type": "Site",
   "topics": [
-    "General"
+    "LLMs",
+    "Tools & Platforms"
   ],
   "summary": "Diffusion LLM. Blazing fast results.",
   "added": "2025-12-09"
