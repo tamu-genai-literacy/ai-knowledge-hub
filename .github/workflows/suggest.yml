@@ -23,7 +23,6 @@ jobs:
       contents: write
       pull-requests: write
       issues: write
-      actions: write
     env:
       GH_TOKEN: ${{ github.token }}
       NUMBER: ${{ github.event.issue.number }}
@@ -85,7 +84,6 @@ jobs:
           git push origin "$BRANCH"
           gh issue edit "$NUMBER" --remove-label needs-changes || true
           # shellcheck disable=SC2016 # backticks are Markdown, not command substitution
-          printf 'Adds `%s`, suggested in #%s.\n\nCloses #%s\n\nReviewer: check the link, topics and description, then merge.\n' "$FILE" "$NUMBER" "$NUMBER" > body.md
+          printf 'Adds `%s`, suggested in #%s.\n\nCloses #%s\n\n**Reviewer:** click **Approve and run workflows** below so the checks run, then check the link, topics and description, and merge.\n' "$FILE" "$NUMBER" "$NUMBER" > body.md
           url=$(gh pr create --head "$BRANCH" --base main --title "Add resource: $TITLE" --body-file body.md --label resource-suggestion)
           gh issue comment "$NUMBER" --body "Thanks! The check passed and opened $url for a maintainer to review."
-          gh workflow run ci.yml --ref "$BRANCH"

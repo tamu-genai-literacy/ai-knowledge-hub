@@ -1,7 +1,7 @@
 name: Check
 
-# Runs on every pull request. The suggestion and AI-summary bots also start it with
-# workflow_dispatch, because pull requests opened by GITHUB_TOKEN do not trigger workflows.
+# Runs on every pull request and push to main. On pull requests opened by the suggestion and
+# AI-summary bots, GitHub waits for a maintainer to click "Approve and run workflows" first.
 on:
   pull_request:
   push:
