@@ -1,0 +1,16 @@
+{
+  "title": "AI Atlas by Sabit Ekin",
+  "url": "https://sabit-ekin.github.io/entc689-ai/atlas.html",
+  "type": "Site",
+  "topics": [
+    "Machine Learning",
+    "Deep Learning",
+    "LLMs"
+  ],
+  "summary": "An interactive study map of AI and machine learning from the ENTC 689 course at Texas A&M: 314 concepts in 18 areas, from the math you need to LLM agents and responsible AI. Each concept says what it is, what it builds on and where it leads, with an example and readings. It adds 12 learning paths and a timeline of AI.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude Opus 5.5"
+}
