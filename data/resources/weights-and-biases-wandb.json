@@ -5,5 +5,16 @@
   "topics": [
     "General"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "An AI developer platform for tracking machine-learning experiments and building LLM applications. It offers run logging, dashboards, dataset and model versioning, hyperparameter sweeps, and Weave tools for tracing and evaluating AI apps; the site also links to docs and AI courses.",
+  "prerequisites": "Python and basic ML model training or LLM app development.",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

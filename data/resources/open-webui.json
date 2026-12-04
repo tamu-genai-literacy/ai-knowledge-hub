@@ -5,5 +5,16 @@
   "topics": [
     "General"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "Open WebUI is an open-source, self-hosted platform that lets you run, connect, and manage various AI models—from local to cloud—through a unified web interface.",
+  "prerequisites": "Basic familiarity with command-line tools and Python programming; no prior AI deployment experience required.",
+  "estimated_time": "Self-paced (≈1-2 hours)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
