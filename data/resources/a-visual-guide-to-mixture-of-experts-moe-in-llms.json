@@ -5,5 +5,16 @@
   "topics": [
     "Mixture of Experts"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A visual guide that explains Mixture of Experts (MoE) architectures in large language models, covering their structure, benefits, and typical use cases.",
+  "prerequisites": "Familiarity with neural networks and transformer-based LLMs",
+  "estimated_time": "15 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

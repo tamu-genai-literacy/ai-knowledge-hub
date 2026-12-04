@@ -5,5 +5,16 @@
   "topics": [
     "Mixture of Experts"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A survey paper that reviews mixture of experts (MoE) techniques in large language models, covering taxonomy, core designs, implementations, applications, and future research directions.",
+  "prerequisites": "Basic familiarity with deep learning and large language models",
+  "estimated_time": "Self-paced (approx. 2-3 hours)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

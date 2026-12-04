@@ -6,5 +6,16 @@
     "LLMs",
     "AI Safety & Society"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A comprehensive report analyzing the opportunities and risks of foundation models, covering their capabilities, technical foundations, applications, and societal impacts.",
+  "prerequisites": "Basic familiarity with machine learning concepts and deep learning (e.g., neural networks, transfer learning)",
+  "estimated_time": "Several hours (self-paced reading)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }
