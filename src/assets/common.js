@@ -45,6 +45,13 @@
   }
   function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function isAi(r, field) { return (r.ai_generated || []).indexOf(field) !== -1; }
+  function levelBadge(r) {
+    var ai = isAi(r, 'difficulty');
+    return el('span', {
+      class: 'level level-' + r.difficulty, text: LEVELS[r.difficulty],
+      title: ai ? 'Level suggested by ' + (r.ai_model || 'a language model') : 'Level'
+    });
+  }
   function aiBadge(r) {
     return el('span', { class: 'ai-badge', title: 'Drafted by ' + (r.ai_model || 'a language model'), text: 'AI-written' });
   }
@@ -74,7 +81,7 @@
   function card(r, opts) {
     opts = opts || {};
     var top = [el('span', { class: 'type' }, [icon(r.type), r.type])];
-    if (r.difficulty) top.push(el('span', { class: 'level level-' + r.difficulty, text: LEVELS[r.difficulty] }));
+    if (r.difficulty) top.push(levelBadge(r));
     top.push(el('span', { class: 'domain', text: domain(r.url) }));
 
     var body = [
@@ -157,5 +164,5 @@
 
   initTheme();
   window.Hub = { el: el, icon: icon, card: card, domain: domain, norm: norm, load: load, LEVELS: LEVELS,
-    safeUrl: safeUrl, isAi: isAi, aiBadge: aiBadge, goTopic: goTopic };
+    safeUrl: safeUrl, isAi: isAi, aiBadge: aiBadge, levelBadge: levelBadge, goTopic: goTopic };
 })();

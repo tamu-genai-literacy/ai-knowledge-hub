@@ -7,7 +7,7 @@ Thank you for helping! Everyone taking part follows the [Code of Conduct](CODE_O
 - **Suggest a resource:** use the [Suggest a resource form](../../issues/new?template=suggest-resource.yml). No Git knowledge needed.
 - **Report a problem:** for a broken link, wrong information or a site bug, use the [problem form](../../issues/new?template=bug-report.yml).
 - **Improve the code or docs:** open a pull request. Please open an issue first if the change is large.
-- **Review AI summary drafts:** check that each draft matches its source.
+- **Review a description:** check a batch of drafted descriptions against their sources. See [below](#review-a-description).
 
 ## What makes a good resource
 
@@ -31,6 +31,29 @@ Thank you for helping! Everyone taking part follows the [Code of Conduct](CODE_O
 
 The site labels any field drafted by a language model **AI-written**. If you use AI to draft a summary,
 list the field in `ai_generated` and name the model in `ai_model`. Then check the text against the source yourself.
+
+## Review a description
+
+Most descriptions were drafted by a language model. Each batch of about ten entries is a pull request, with an issue
+labelled [help wanted](../../issues?q=is%3Aopen+label%3A%22help+wanted%22) that lists its entries. You need a GitHub
+account, but no coding.
+
+1. **Claim a batch.** Comment "I'll take this" on the issue, so two people don't review the same batch.
+2. **Open the pull request** linked in the issue, and go to **Files changed**. Each file is one resource.
+3. **Open each link** and check the entry against the source:
+   - **summary:** says what the resource is and what a learner gets from it, with nothing the source doesn't support
+     (no invented numbers, authors or features);
+   - **difficulty:** `beginner`, `intermediate` or `advanced` fits the source;
+   - **prerequisites** and **estimated_time:** reasonable for a learner;
+   - **link:** works and goes to the original source, not a copy.
+4. **Fix what's wrong.** Click a line, then **Add a suggestion** to propose new text, or leave a comment. If you rewrite
+   a field yourself, also take it out of `ai_generated`: it is now written by a person. Leave fields you only checked
+   in `ai_generated`, since the AI-written label tells readers where the text came from.
+5. **Finish the review.** Choose **Review changes**, then **Approve** with "Checked against sources", or **Request
+   changes**. Tick the entries you checked in the issue.
+
+A maintainer merges the batch once one person has checked every entry. Reviewers are credited in
+[CONTRIBUTORS.md](CONTRIBUTORS.md) if they want to be.
 
 ## Code changes
 
