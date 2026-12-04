@@ -11,6 +11,9 @@ and versions follow [Semantic Versioning](https://semver.org/).
   Models, each with a place on the Explore map.
 - The AI Atlas from the same course (https://sabit-ekin.github.io/entc689-ai/atlas.html), an interactive study map
   of 314 AI and machine-learning concepts.
+- An **AI Atlas** tab in the header: the course's interactive Atlas (map, learning paths, timeline and concept
+  list) inside the hub, with the hub's header, fonts and light/dark theme. `npm run sync:atlas` copies the latest
+  version from the course site.
 - A daily **Archive traffic** workflow saves GitHub's repository traffic numbers, which GitHub keeps for only
   14 days, to the `traffic-data` branch. It needs a `TRAFFIC_TOKEN` secret (see `docs/maintaining.md`).
 

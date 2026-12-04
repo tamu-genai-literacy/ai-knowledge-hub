@@ -66,6 +66,23 @@ like the rest of the repository; they hold no personal data.
   "More to explore" area on the map, and on Browse. A top-level area's `description` is the line shown
   under its name on the home page.
 
+## Updating the AI Atlas tab
+
+The **AI Atlas** tab (`atlas.html`) is a copy of the AI Atlas from the ENTC 689 course site
+(https://sabit-ekin.github.io/entc689-ai/atlas.html), shown with the hub's header, fonts and theme. To pick up
+changes to the Atlas, run
+
+```
+npm run sync:atlas
+```
+
+and open a pull request with the result. The script rewrites `src/atlas.html` and `src/assets/atlas/`; do not edit
+those by hand. It scopes the Atlas's styles to the page, renames the CSS variables and class names it shares with
+the hub, points links to course sections at the course site, and stops with a message if the course page has
+changed shape. The hub's colours and fonts for the tab are set in the "AI Atlas tab" block of
+`src/assets/styles.css`. The Atlas loads MathJax from cdnjs.cloudflare.com when a concept with a formula is opened;
+it is the only page that loads anything from another site.
+
 ## Releasing
 
 Update `CHANGELOG.md` and the `version` in `package.json` and `CITATION.cff`, then create a GitHub release with a
