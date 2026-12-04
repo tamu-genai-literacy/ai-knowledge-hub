@@ -1,0 +1,15 @@
+{
+  "title": "How Transformer LLMs Work by DeepLearning.AI with Jay Alammar and Maarten Grootendorst",
+  "url": "https://www.deeplearning.ai/courses/how-transformer-llms-work",
+  "type": "Course",
+  "topics": [
+    "Transformers",
+    "LLMs"
+  ],
+  "summary": "Short course on tokenizers, attention and the transformer block, with code.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

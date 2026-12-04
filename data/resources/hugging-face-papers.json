@@ -1,0 +1,14 @@
+{
+  "title": "Hugging Face Papers",
+  "url": "https://huggingface.co/papers",
+  "type": "Site",
+  "topics": [
+    "Tools & Platforms"
+  ],
+  "summary": "Daily list of new AI papers, with links to code and models.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

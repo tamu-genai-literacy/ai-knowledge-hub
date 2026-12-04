@@ -1,0 +1,15 @@
+{
+  "title": "Welch Labs",
+  "url": "https://www.youtube.com/@WelchLabs",
+  "type": "Video",
+  "topics": [
+    "People to Follow",
+    "Deep Learning"
+  ],
+  "summary": "Deep dives into how AI models work.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

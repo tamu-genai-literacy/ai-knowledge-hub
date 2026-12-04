@@ -1,0 +1,14 @@
+{
+  "title": "How Diffusion Models Work by DeepLearning.AI",
+  "url": "https://www.deeplearning.ai/courses/diffusion-models",
+  "type": "Course",
+  "topics": [
+    "Diffusion Models"
+  ],
+  "summary": "Short course that builds and trains a small diffusion model.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

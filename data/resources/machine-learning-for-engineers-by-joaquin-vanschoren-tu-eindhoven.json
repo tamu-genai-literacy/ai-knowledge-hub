@@ -1,0 +1,14 @@
+{
+  "title": "Machine Learning for Engineers by Joaquin Vanschoren, TU Eindhoven",
+  "url": "https://ml-course.github.io/master/",
+  "type": "Notes",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Lecture notebooks with Python code, from linear models and trees to neural networks.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

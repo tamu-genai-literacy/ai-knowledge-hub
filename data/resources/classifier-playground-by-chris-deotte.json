@@ -1,0 +1,14 @@
+{
+  "title": "Classifier Playground by Chris Deotte",
+  "url": "https://www.ccom.ucsd.edu/~cdeotte/programs/classify.html",
+  "type": "Tool",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Click points and compare k-nearest neighbors, a decision tree, naive Bayes, logistic regression and a linear SVM.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "The Illustrated Transformer by Jay Alammar",
+  "url": "https://jalammar.github.io/illustrated-transformer/",
+  "type": "Article",
+  "topics": [
+    "Transformers"
+  ],
+  "summary": "The classic picture-by-picture tour of attention and the transformer.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

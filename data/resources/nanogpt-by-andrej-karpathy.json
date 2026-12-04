@@ -1,0 +1,14 @@
+{
+  "title": "nanoGPT by Andrej Karpathy",
+  "url": "https://github.com/karpathy/nanoGPT",
+  "type": "Repository",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "A small, readable code base for training and fine-tuning GPT models.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Principal component analysis explained visually by Victor Powell and Lewis Lehe, Setosa",
+  "url": "https://setosa.io/ev/principal-component-analysis/",
+  "type": "Tool",
+  "topics": [
+    "Unsupervised"
+  ],
+  "summary": "Drag points in 2D and 3D and watch the principal components turn to follow the spread of the data.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

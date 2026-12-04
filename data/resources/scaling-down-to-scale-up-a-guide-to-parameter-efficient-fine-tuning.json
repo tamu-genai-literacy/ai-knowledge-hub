@@ -1,0 +1,14 @@
+{
+  "title": "Scaling down to scale up: a guide to parameter-efficient fine-tuning",
+  "url": "https://arxiv.org/abs/2303.15647",
+  "type": "Paper",
+  "topics": [
+    "Fine-tuning"
+  ],
+  "summary": "A survey that sorts the many parameter-efficient methods into families.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

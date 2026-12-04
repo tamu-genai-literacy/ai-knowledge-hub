@@ -1,0 +1,14 @@
+{
+  "title": "The transformer architecture: a visual guide by Hendrik Erz",
+  "url": "https://www.hendrik-erz.de/storage/app/media/pdf/Transformers_v1.1.pdf",
+  "type": "Notes",
+  "topics": [
+    "Transformers"
+  ],
+  "summary": "A long illustrated PDF that follows data through a transformer.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

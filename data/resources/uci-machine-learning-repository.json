@@ -1,0 +1,14 @@
+{
+  "title": "UCI Machine Learning Repository",
+  "url": "https://archive.ics.uci.edu/",
+  "type": "Platform",
+  "topics": [
+    "Tools & Platforms"
+  ],
+  "summary": "Classic tabular datasets with descriptions.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

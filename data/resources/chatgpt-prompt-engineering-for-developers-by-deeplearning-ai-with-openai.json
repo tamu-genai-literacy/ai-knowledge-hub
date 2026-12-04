@@ -1,0 +1,14 @@
+{
+  "title": "ChatGPT Prompt Engineering for Developers by DeepLearning.AI with OpenAI",
+  "url": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng",
+  "type": "Course",
+  "topics": [
+    "Prompt Engineering"
+  ],
+  "summary": "Short course on clear instructions, iterating on prompts and common tasks such as summarizing and transforming text.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

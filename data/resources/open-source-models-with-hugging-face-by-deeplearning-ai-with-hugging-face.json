@@ -1,0 +1,14 @@
+{
+  "title": "Open Source Models with Hugging Face by DeepLearning.AI with Hugging Face",
+  "url": "https://www.deeplearning.ai/courses/open-source-models-hugging-face",
+  "type": "Course",
+  "topics": [
+    "Hugging Face/Gradio"
+  ],
+  "summary": "Short course on running open models for text, audio and images with a few lines of code.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

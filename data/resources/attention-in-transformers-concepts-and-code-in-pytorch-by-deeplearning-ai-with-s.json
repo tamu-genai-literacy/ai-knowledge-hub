@@ -1,0 +1,14 @@
+{
+  "title": "Attention in Transformers: Concepts and Code in PyTorch by DeepLearning.AI with StatQuest",
+  "url": "https://www.deeplearning.ai/courses/attention-in-transformers-concepts-and-code-in-pytorch",
+  "type": "Course",
+  "topics": [
+    "Transformers"
+  ],
+  "summary": "Short course that codes self-attention and masked attention in PyTorch.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

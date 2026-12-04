@@ -1,0 +1,14 @@
+{
+  "title": "AI Index Report",
+  "url": "https://hai.stanford.edu/ai-index",
+  "type": "Site",
+  "topics": [
+    "AI Safety & Society"
+  ],
+  "summary": "A yearly report on AI research, industry, policy and public opinion.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

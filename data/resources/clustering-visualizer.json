@@ -1,0 +1,14 @@
+{
+  "title": "Clustering Visualizer",
+  "url": "https://clustering-visualizer.web.app/kmeans",
+  "type": "Tool",
+  "topics": [
+    "Unsupervised"
+  ],
+  "summary": "Place points on a canvas and animate k-means, DBSCAN, hierarchical and mean-shift clustering on them.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Collaborative Writing and Coding with OpenAI Canvas by DeepLearning.AI with OpenAI",
+  "url": "https://www.deeplearning.ai/courses/collaborative-writing-and-coding-with-openai-canvas",
+  "type": "Course",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "Short course on editing documents and code side by side with a model.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

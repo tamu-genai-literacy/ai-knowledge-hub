@@ -1,0 +1,14 @@
+{
+  "title": "GAN Lab by Polo Club, Georgia Tech, with Google",
+  "url": "https://poloclub.github.io/ganlab/",
+  "type": "Tool",
+  "topics": [
+    "GANs"
+  ],
+  "summary": "Train a small GAN in the browser and watch the generator and discriminator compete.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

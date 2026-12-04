@@ -1,0 +1,15 @@
+{
+  "title": "Building Systems with the ChatGPT API by DeepLearning.AI with OpenAI",
+  "url": "https://www.deeplearning.ai/courses/chatgpt-building-system",
+  "type": "Course",
+  "topics": [
+    "Prompt Engineering",
+    "LLMs"
+  ],
+  "summary": "Short course on chaining prompts, checking outputs and evaluating a small LLM application.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

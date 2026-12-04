@@ -1,0 +1,14 @@
+{
+  "title": "arXiv: machine learning, recent",
+  "url": "https://arxiv.org/list/cs.LG/recent",
+  "type": "Site",
+  "topics": [
+    "Tools & Platforms"
+  ],
+  "summary": "Where most ML papers appear first, free to read.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

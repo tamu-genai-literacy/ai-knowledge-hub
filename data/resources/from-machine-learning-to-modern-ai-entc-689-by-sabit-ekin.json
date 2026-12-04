@@ -1,0 +1,16 @@
+{
+  "title": "From Machine Learning to Modern AI (ENTC 689) by Sabit Ekin",
+  "url": "https://sabit-ekin.github.io/entc689-ai/",
+  "type": "Notes",
+  "topics": [
+    "Machine Learning",
+    "Deep Learning",
+    "LLMs"
+  ],
+  "summary": "Free interactive course notes from Texas A&M that go from machine learning basics to transformers, generative models and agents. Every section works as notes or slides, with Python that runs in the browser, exercises that check your code, simulations, a glossary and an interactive map of the AI landscape.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude Opus 5.5"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Deep Reinforcement Learning Course by Hugging Face",
+  "url": "https://huggingface.co/learn/deep-rl-course",
+  "type": "Course",
+  "topics": [
+    "Reinforcement Learning",
+    "Hugging Face/Gradio"
+  ],
+  "summary": "Free course from Q-learning to PPO, with hands-on agents.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

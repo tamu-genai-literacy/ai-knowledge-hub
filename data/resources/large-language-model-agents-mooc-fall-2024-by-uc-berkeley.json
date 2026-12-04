@@ -1,0 +1,14 @@
+{
+  "title": "Large Language Model Agents (MOOC, Fall 2024) by UC Berkeley",
+  "url": "https://llmagents-learning.org/f24",
+  "type": "Notes",
+  "topics": [
+    "Agentic AI"
+  ],
+  "summary": "Recorded lectures by researchers who build agents, with slides and readings.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

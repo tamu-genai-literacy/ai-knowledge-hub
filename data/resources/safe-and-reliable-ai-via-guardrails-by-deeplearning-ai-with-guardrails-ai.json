@@ -1,0 +1,14 @@
+{
+  "title": "Safe and Reliable AI via Guardrails by DeepLearning.AI with Guardrails AI",
+  "url": "https://www.deeplearning.ai/courses/safe-and-reliable-ai-via-guardrails",
+  "type": "Course",
+  "topics": [
+    "AI Safety & Society"
+  ],
+  "summary": "Short course on validating inputs and outputs of an LLM application.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

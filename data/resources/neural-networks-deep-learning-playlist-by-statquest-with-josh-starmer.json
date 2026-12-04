@@ -1,0 +1,15 @@
+{
+  "title": "Neural Networks / Deep Learning (playlist) by StatQuest with Josh Starmer",
+  "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1",
+  "type": "Video",
+  "topics": [
+    "Neural Networks",
+    "Deep Learning"
+  ],
+  "summary": "Slow, clear explanations with small worked numbers, from the first neuron to transformers.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

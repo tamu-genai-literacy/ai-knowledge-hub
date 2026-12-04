@@ -1,0 +1,14 @@
+{
+  "title": "Dive into Deep Learning by Zhang, Lipton, Li & Smola",
+  "url": "https://d2l.ai/",
+  "type": "Book",
+  "topics": [
+    "Deep Learning"
+  ],
+  "summary": "Interactive book with runnable code for every chapter.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

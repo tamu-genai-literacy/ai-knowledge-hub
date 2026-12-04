@@ -1,0 +1,14 @@
+{
+  "title": "Understanding Deep Learning by S. J. D. Prince",
+  "url": "https://udlbook.github.io/udlbook/",
+  "type": "Book",
+  "topics": [
+    "Deep Learning"
+  ],
+  "summary": "Clear figures and Python notebooks; free PDF.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

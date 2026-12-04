@@ -1,0 +1,14 @@
+{
+  "title": "Machine Learning Playground",
+  "url": "https://ml-playground.com/",
+  "type": "Tool",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Click points of two classes, then train k-nearest neighbors, a perceptron, an SVM, a small neural network or a decision tree on them.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

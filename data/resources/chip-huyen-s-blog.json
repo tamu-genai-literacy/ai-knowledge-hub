@@ -1,0 +1,15 @@
+{
+  "title": "Chip Huyen's blog",
+  "url": "https://huyenchip.com/blog/",
+  "type": "Site",
+  "topics": [
+    "People to Follow",
+    "LLMs"
+  ],
+  "summary": "Building and running real AI systems.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

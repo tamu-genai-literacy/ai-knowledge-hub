@@ -1,0 +1,14 @@
+{
+  "title": "Neural networks (series) by 3Blue1Brown",
+  "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+  "type": "Video",
+  "topics": [
+    "Neural Networks"
+  ],
+  "summary": "Animated videos that go from one neuron to gradient descent, backpropagation, transformers and how LLMs store facts.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

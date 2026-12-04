@@ -1,7 +1,9 @@
 [
   "General",
+  "Machine Learning",
   "Neural Networks",
   "Deep Learning",
+  "Reinforcement Learning",
   "Transformers",
   "LLMs",
   "Prompt Engineering",
@@ -16,6 +18,7 @@
   "NN Scaling Laws",
   "GANs",
   "Variational Autoencoders",
+  "Diffusion Models",
   "Unsupervised",
   "Tools & Platforms",
   "People to Follow",

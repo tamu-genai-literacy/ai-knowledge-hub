@@ -1,0 +1,15 @@
+{
+  "title": "Polo Club of Data Science",
+  "url": "https://poloclub.github.io/",
+  "type": "Site",
+  "topics": [
+    "People to Follow",
+    "Deep Learning"
+  ],
+  "summary": "The lab behind CNN Explainer, Transformer Explainer, Diffusion Explainer and GAN Lab; its page lists more interactive explainers.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

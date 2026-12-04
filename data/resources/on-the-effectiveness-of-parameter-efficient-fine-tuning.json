@@ -1,0 +1,14 @@
+{
+  "title": "On the effectiveness of parameter-efficient fine-tuning",
+  "url": "https://arxiv.org/abs/2211.15583",
+  "type": "Paper",
+  "topics": [
+    "Fine-tuning"
+  ],
+  "summary": "Why tuning only a few parameters can still work well.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

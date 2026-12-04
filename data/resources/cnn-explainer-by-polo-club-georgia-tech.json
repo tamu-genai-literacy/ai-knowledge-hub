@@ -1,0 +1,14 @@
+{
+  "title": "CNN Explainer by Polo Club, Georgia Tech",
+  "url": "https://poloclub.github.io/cnn-explainer/",
+  "type": "Tool",
+  "topics": [
+    "Deep Learning"
+  ],
+  "summary": "Click through every layer of a small convolutional network classifying an image.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Speech and Language Processing (3rd ed. draft) by Jurafsky & Martin",
+  "url": "https://web.stanford.edu/~jurafsky/slp3/",
+  "type": "Book",
+  "topics": [
+    "Transformers",
+    "LLMs"
+  ],
+  "summary": "Language processing from n-grams to transformers and LLMs; free draft chapters.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

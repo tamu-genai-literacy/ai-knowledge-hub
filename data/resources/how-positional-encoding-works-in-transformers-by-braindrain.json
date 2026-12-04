@@ -1,0 +1,14 @@
+{
+  "title": "How positional encoding works in transformers by BrainDrain",
+  "url": "https://www.youtube.com/watch?v=T3OT8kqoqjc",
+  "type": "Video",
+  "topics": [
+    "Transformers"
+  ],
+  "summary": "Why a transformer needs position information and how positional encodings add it.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

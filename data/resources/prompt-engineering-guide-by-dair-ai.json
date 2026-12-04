@@ -1,0 +1,14 @@
+{
+  "title": "Prompt Engineering Guide by DAIR.AI",
+  "url": "https://www.promptingguide.ai/",
+  "type": "Site",
+  "topics": [
+    "Prompt Engineering"
+  ],
+  "summary": "Open guide to prompting techniques, with examples and links to the papers.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

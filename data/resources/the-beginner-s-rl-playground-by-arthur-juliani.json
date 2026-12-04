@@ -1,0 +1,14 @@
+{
+  "title": "The Beginner's RL Playground by Arthur Juliani",
+  "url": "https://awjuliani.github.io/web-rl-playground/",
+  "type": "Tool",
+  "topics": [
+    "Reinforcement Learning"
+  ],
+  "summary": "Build a small grid world with goals and hazards, then watch Q-learning, SARSA, Monte Carlo or actor-critic learn it, changing the learning rate, discount and exploration as you go.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Ahead of AI (newsletter)",
+  "url": "https://magazine.sebastianraschka.com/",
+  "type": "Site",
+  "topics": [
+    "People to Follow",
+    "LLMs"
+  ],
+  "summary": "Long, careful write-ups of new LLM research.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Diffusion Explainer by Polo Club, Georgia Tech",
+  "url": "https://poloclub.github.io/diffusion-explainer/",
+  "type": "Tool",
+  "topics": [
+    "Diffusion Models"
+  ],
+  "summary": "Watch Stable Diffusion turn noise into an image, step by step, from a prompt.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

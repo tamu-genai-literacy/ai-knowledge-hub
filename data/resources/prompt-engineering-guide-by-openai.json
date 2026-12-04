@@ -1,0 +1,14 @@
+{
+  "title": "Prompt engineering guide by OpenAI",
+  "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+  "type": "Article",
+  "topics": [
+    "Prompt Engineering"
+  ],
+  "summary": "Official guide to prompting OpenAI models.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

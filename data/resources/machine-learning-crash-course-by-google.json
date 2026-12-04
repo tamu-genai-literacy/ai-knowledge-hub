@@ -1,0 +1,14 @@
+{
+  "title": "Machine Learning Crash Course by Google",
+  "url": "https://developers.google.com/machine-learning/crash-course",
+  "type": "Course",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Short, practical lessons with interactive exercises on regression, classification and data.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

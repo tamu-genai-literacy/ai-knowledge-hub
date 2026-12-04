@@ -1,0 +1,14 @@
+{
+  "title": "Synthetic Tabular Data Generation Using Transformers by NVIDIA DLI",
+  "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-09+V1",
+  "type": "Course",
+  "topics": [
+    "Transformers"
+  ],
+  "summary": "Self-paced course on generating realistic tables of data.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

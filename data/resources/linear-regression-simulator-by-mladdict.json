@@ -1,0 +1,14 @@
+{
+  "title": "Linear Regression Simulator by MLaddict",
+  "url": "https://www.mladdict.com/linear-regression-simulator",
+  "type": "Tool",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Watch linear regression fit a line to points in your browser.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "CS 230 Deep Learning cheatsheets by Afshine and Shervine Amidi, Stanford",
+  "url": "https://stanford.edu/~shervine/teaching/cs-230/",
+  "type": "Notes",
+  "topics": [
+    "Deep Learning"
+  ],
+  "summary": "Convolutional and recurrent networks, and practical tips such as data augmentation, batch normalization and initialization.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

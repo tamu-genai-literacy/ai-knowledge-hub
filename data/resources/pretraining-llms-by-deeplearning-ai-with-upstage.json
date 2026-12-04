@@ -1,0 +1,14 @@
+{
+  "title": "Pretraining LLMs by DeepLearning.AI with Upstage",
+  "url": "https://www.deeplearning.ai/courses/pretraining-llms",
+  "type": "Course",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "Short course on data preparation and pretraining a small LLM.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

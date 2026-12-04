@@ -1,0 +1,14 @@
+{
+  "title": "Reinforcement Learning: An Introduction (2nd ed.) by Sutton & Barto",
+  "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/",
+  "type": "Book",
+  "topics": [
+    "Reinforcement Learning"
+  ],
+  "summary": "The standard reinforcement-learning text, by Sutton and Barto. The authors also share a free PDF on their own site, incompleteideas.net.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

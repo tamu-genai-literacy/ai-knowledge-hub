@@ -1,0 +1,14 @@
+{
+  "title": "Teachable Machine by Google",
+  "url": "https://teachablemachine.withgoogle.com/",
+  "type": "Tool",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "Train an image, sound or pose classifier with your webcam, no code needed.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

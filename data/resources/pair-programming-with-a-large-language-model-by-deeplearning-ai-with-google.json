@@ -1,0 +1,14 @@
+{
+  "title": "Pair Programming with a Large Language Model by DeepLearning.AI with Google",
+  "url": "https://www.deeplearning.ai/courses/pair-programming-llm",
+  "type": "Course",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "Short course on using an LLM to write, explain and debug code.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

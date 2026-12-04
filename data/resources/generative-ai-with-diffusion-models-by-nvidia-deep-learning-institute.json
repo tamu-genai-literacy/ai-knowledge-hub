@@ -1,0 +1,14 @@
+{
+  "title": "Generative AI with Diffusion Models by NVIDIA Deep Learning Institute",
+  "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-14+V1",
+  "type": "Course",
+  "topics": [
+    "Diffusion Models"
+  ],
+  "summary": "Self-paced course on building a diffusion model with a U-Net.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

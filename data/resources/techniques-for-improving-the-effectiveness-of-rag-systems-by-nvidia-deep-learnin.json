@@ -1,0 +1,14 @@
+{
+  "title": "Techniques for Improving the Effectiveness of RAG Systems by NVIDIA Deep Learning Institute",
+  "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-20+V1",
+  "type": "Course",
+  "topics": [
+    "RAG"
+  ],
+  "summary": "Self-paced course on making retrieval more accurate.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

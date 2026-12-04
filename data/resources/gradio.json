@@ -1,0 +1,15 @@
+{
+  "title": "Gradio",
+  "url": "https://www.gradio.app/",
+  "type": "Platform",
+  "topics": [
+    "Hugging Face/Gradio",
+    "Tools & Platforms"
+  ],
+  "summary": "Web demos for models in a few lines of Python.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

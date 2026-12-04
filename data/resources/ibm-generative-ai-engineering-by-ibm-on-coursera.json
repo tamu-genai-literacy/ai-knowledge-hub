@@ -1,0 +1,14 @@
+{
+  "title": "IBM Generative AI Engineering by IBM on Coursera",
+  "url": "https://www.coursera.org/professional-certificates/ibm-generative-ai-engineering",
+  "type": "Course",
+  "topics": [
+    "LLMs"
+  ],
+  "summary": "A long certificate program from Python to transformers, RAG and agents.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

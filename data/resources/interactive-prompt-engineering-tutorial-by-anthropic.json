@@ -1,0 +1,14 @@
+{
+  "title": "Interactive prompt engineering tutorial by Anthropic",
+  "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+  "type": "Repository",
+  "topics": [
+    "Prompt Engineering"
+  ],
+  "summary": "Notebook lessons with exercises, from basic structure to complex prompts.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

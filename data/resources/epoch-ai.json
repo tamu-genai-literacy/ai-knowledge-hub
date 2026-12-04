@@ -1,0 +1,15 @@
+{
+  "title": "Epoch AI",
+  "url": "https://epoch.ai/",
+  "type": "Site",
+  "topics": [
+    "People to Follow",
+    "NN Scaling Laws"
+  ],
+  "summary": "Data and charts on compute, model size and AI progress.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Practical Deep Learning for Coders",
+  "url": "https://course.fast.ai/",
+  "type": "Course",
+  "topics": [
+    "Deep Learning"
+  ],
+  "summary": "Top-down course: train real models first, then learn how they work.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

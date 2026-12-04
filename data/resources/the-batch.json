@@ -1,0 +1,14 @@
+{
+  "title": "The Batch",
+  "url": "https://www.deeplearning.ai/the-batch/",
+  "type": "Site",
+  "topics": [
+    "People to Follow"
+  ],
+  "summary": "Weekly AI news with short explanations.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

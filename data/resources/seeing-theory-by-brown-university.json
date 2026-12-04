@@ -1,0 +1,14 @@
+{
+  "title": "Seeing Theory by Brown University",
+  "url": "https://seeing-theory.brown.edu/",
+  "type": "Tool",
+  "topics": [
+    "Machine Learning"
+  ],
+  "summary": "A visual introduction to probability and statistics, a good companion to the probability review.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

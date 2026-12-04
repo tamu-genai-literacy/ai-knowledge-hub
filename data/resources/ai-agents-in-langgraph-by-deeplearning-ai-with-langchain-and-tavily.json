@@ -1,0 +1,15 @@
+{
+  "title": "AI Agents in LangGraph by DeepLearning.AI with LangChain and Tavily",
+  "url": "https://www.deeplearning.ai/courses/ai-agents-in-langgraph",
+  "type": "Course",
+  "topics": [
+    "Agentic AI",
+    "LangChain"
+  ],
+  "summary": "Short course that builds an agent from scratch, then with LangGraph.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "3D visualization of a convolutional network by Adam Harley",
+  "url": "https://adamharley.com/nn_vis/cnn/3d.html",
+  "type": "Tool",
+  "topics": [
+    "Deep Learning"
+  ],
+  "summary": "Draw a digit and fly around a 3D view of every activation in a small convolutional network that reads it.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}

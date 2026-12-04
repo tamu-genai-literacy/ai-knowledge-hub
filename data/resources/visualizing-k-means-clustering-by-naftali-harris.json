@@ -1,0 +1,14 @@
+{
+  "title": "Visualizing k-means clustering by Naftali Harris",
+  "url": "https://www.naftaliharris.com/blog/visualizing-k-means-clustering/",
+  "type": "Tool",
+  "topics": [
+    "Unsupervised"
+  ],
+  "summary": "Pick a dataset and a way to place the first centroids, then step through k-means one update at a time.",
+  "added": "2026-12-04",
+  "ai_generated": [
+    "summary"
+  ],
+  "ai_model": "Claude (Anthropic), for the ENTC 689 course notes"
+}
