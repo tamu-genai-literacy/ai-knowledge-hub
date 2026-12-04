@@ -3,6 +3,7 @@
     "id": "foundations",
     "label": "Foundations",
     "color": "#7ab8e8",
+    "description": "How neural networks learn, core study material, and the ideas deep learning grew from.",
     "children": [
       {
         "id": "neural-networks",
@@ -100,6 +101,7 @@
     "id": "generative-ai",
     "label": "Generative AI",
     "color": "#d39ae6",
+    "description": "Models that create new data: GANs, variational autoencoders and diffusion.",
     "children": [
       {
         "id": "generative-models",
@@ -143,6 +145,7 @@
     "id": "llms",
     "label": "Large Language Models",
     "color": "#9ea6f0",
+    "description": "How large language models are built, trained, aligned and prompted.",
     "children": [
       {
         "id": "llm-architecture",
@@ -247,6 +250,7 @@
     "id": "building-apps",
     "label": "Building AI Apps",
     "color": "#7fcfae",
+    "description": "Agents, frameworks and retrieval: turning models into working applications.",
     "children": [
       {
         "id": "agents",
@@ -309,6 +313,7 @@
     "id": "tools-platforms",
     "label": "Tools & Platforms",
     "color": "#efc27e",
+    "description": "Notebooks, playgrounds and tools for running, testing and comparing models.",
     "children": [
       {
         "id": "coding-environments",
@@ -364,6 +369,7 @@
     "id": "people",
     "label": "People to Follow",
     "color": "#ef9fae",
+    "description": "Researchers, educators and channels worth following.",
     "children": [
       {
         "id": "experts",

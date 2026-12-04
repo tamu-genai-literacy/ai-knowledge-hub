@@ -43,7 +43,9 @@ set the repository variable `OPENROUTER_MODEL`.
 - `data/topics.json`: the topic list and the order of sections on Browse. Keep the topic list in
   `.github/ISSUE_TEMPLATE/suggest-resource.yml` the same; `npm test` checks this.
 - `data/taxonomy.json`: the Explore tree. A leaf claims resources by exact `titles` or `contentTypes` first,
-  then by `tags` (topics). Each resource appears once. Resources no leaf claims still appear on Browse.
+  then by `tags` (topics). Each resource appears once. Resources no leaf claims are shown in a
+  "More to explore" area on the map, and on Browse. A top-level area's `description` is the line shown
+  under its name on the home page.
 
 ## Releasing
 

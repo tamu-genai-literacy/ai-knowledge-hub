@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse · {{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/theme.js"></script>
+</head>
+<body data-page="browse">
+  <a class="skip" href="#results">Skip to resources</a>
+  <!-- include:header -->
+
+  <main>
+    <section class="hero hero-compact">
+      <div class="wrap">
+        <p class="eyebrow">Browse</p>
+        <h1>Every resource, searchable.</h1>
+        <p class="lede" id="lede">{{description}}</p>
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M10 3a7 7 0 0 1 5.6 11.2l4.6 4.6-1.4 1.4-4.6-4.6A7 7 0 1 1 10 3Zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/></svg>
+          <input id="q" type="search" placeholder="Search titles, topics, sources…" autocomplete="off" aria-label="Search resources">
+          <kbd>/</kbd>
+        </label>
+      </div>
+    </section>
+
+    <section class="wrap controls" aria-label="Filters">
+      <div class="chips" id="topics" role="group" aria-label="Topics"></div>
+      <div class="filter-row">
+        <div class="filter-group">
+          <div class="seg" id="types" role="group" aria-label="Resource type"></div>
+          <div class="seg" id="levels" role="group" aria-label="Difficulty"></div>
+        </div>
+        <label class="sort">Sort
+          <select id="sort">
+            <option value="topic">By topic</option>
+            <option value="new">Newest</option>
+            <option value="az">A–Z</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="wrap" id="results" aria-live="polite">
+      <p class="status" id="status">Loading resources…</p>
+      <div id="list"></div>
+    </section>
+  </main>
+
+  <!-- include:footer -->
+  <script src="assets/common.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

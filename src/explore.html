@@ -2,67 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Explore · {{title}}</title>
-  <meta name="description" content="{{description}}">
-  <meta property="og:title" content="{{title}}">
-  <meta property="og:description" content="{{description}}">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css">
-  <script src="assets/theme.js"></script>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="./">
+  <script>location.replace('./' + location.hash);</script>
+  <meta http-equiv="refresh" content="0; url=./">
 </head>
-<body>
-  <a class="skip" href="#bubbles">Skip to the map</a>
-
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href="./" aria-label="{{title}} home">
-        <img src="assets/favicon.svg" alt="" width="32" height="32">
-        <span>
-          <strong>{{title}}</strong>
-          <small>{{initiative}}</small>
-        </span>
-      </a>
-      <nav class="topbar-actions" aria-label="Main">
-        <a class="navlink" href="./">Browse</a>
-        <a class="navlink" href="explore.html" aria-current="page">Explore</a>
-        <a class="btn btn-ghost" data-suggest href="#" target="_blank" rel="noopener">Suggest a resource</a>
-        <button class="btn btn-icon" data-theme-toggle type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
-        </button>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero hero-compact">
-      <div class="wrap">
-        <h1>Explore by area</h1>
-        <p class="lede">Pick an area to zoom in. Bubble size shows how many resources it holds.</p>
-      </div>
-    </section>
-    <section class="wrap explore">
-      <nav class="crumbs" id="crumbs" aria-label="Explore path"></nav>
-      <div class="bubbles" id="bubbles"></div>
-      <div id="results" aria-live="polite">
-        <p class="status" id="status">Loading…</p>
-        <div id="list"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap">
-      <p>{{title}} is part of the {{initiative}}, curated by {{curator}}, {{institution}}.
-        The first version was built by <a data-repo-link="CONTRIBUTORS.md" href="#">student contributors</a>.</p>
-      <p>Summaries marked <span class="ai-badge">AI-written</span> were drafted by a language model; new ones are reviewed by a person before they are published.
-        Links open the original sources, which belong to their authors.</p>
-      <p><a data-repo-link href="#">Source on GitHub</a> · Code: MIT · Resource data: CC BY 4.0</p>
-    </div>
-  </footer>
-
-  <script src="assets/common.js"></script>
-  <script src="assets/explore.js"></script>
-</body>
+<body><p>The map has moved to the <a href="./">home page</a>.</p></body>
 </html>
