@@ -5,5 +5,16 @@
   "topics": [
     "Deep Learning"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A PDF document containing a suggested reading list for Stanford's CS379c course, covering foundational papers in deep learning and neural networks.",
+  "prerequisites": "Basic linear algebra, probability, and programming (Python) knowledge; familiarity with machine learning concepts",
+  "estimated_time": "Self-paced, roughly 30 minutes to skim the list",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

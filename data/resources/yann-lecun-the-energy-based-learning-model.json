@@ -5,5 +5,16 @@
   "topics": [
     "Deep Learning"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A 2021 lecture by Yann LeCun on energy-based learning models, presented by the Mathematical Picture Language channel.",
+  "prerequisites": "Familiarity with basic machine learning and calculus",
+  "estimated_time": "1 hour",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

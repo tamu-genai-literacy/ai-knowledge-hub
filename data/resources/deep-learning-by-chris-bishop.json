@@ -5,5 +5,16 @@
   "topics": [
     "Deep Learning"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A bestselling, comprehensive deep learning textbook from Springer that offers a clear, multi-modal introduction to core concepts and modern architectures, suitable for both newcomers and experienced practitioners.",
+  "prerequisites": "None (the book includes a self-contained math introduction)",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
