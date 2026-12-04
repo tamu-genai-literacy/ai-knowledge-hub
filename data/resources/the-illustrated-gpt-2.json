@@ -1,0 +1,14 @@
+{
+  "title": "The Illustrated GPT-2",
+  "url": "https://jalammar.github.io/illustrated-gpt2/",
+  "type": "Article",
+  "topics": [
+    "Transformers",
+    "LLMs"
+  ],
+  "difficulty": "beginner",
+  "summary": "A visual, step-by-step walk-through of how GPT-2 generates text, from self-attention to decoder-only Transformer blocks.",
+  "prerequisites": "Basic idea of neural networks",
+  "estimated_time": "45 minutes",
+  "added": "2026-12-04"
+}
