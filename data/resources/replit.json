@@ -5,5 +5,16 @@
   "topics": [
     "Tools & Platforms"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "Replit is an online platform that lets you create apps, websites, and other projects without writing code, featuring AI agents (Agent 4) that automate development tasks, provide full-stack infrastructure, and enable collaborative, real-time building.",
+  "prerequisites": "None (beginner-friendly)",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

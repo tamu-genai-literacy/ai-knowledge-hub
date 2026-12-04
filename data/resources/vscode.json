@@ -5,5 +5,16 @@
   "topics": [
     "Tools & Platforms"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "VS Code is a free, open-source, cross-platform code editor that supports extensions, AI-powered features like GitHub Copilot, and multi-agent development workflows.",
+  "prerequisites": "Basic familiarity with programming and command-line tools; no specific VS Code knowledge required",
+  "estimated_time": "Minutes to explore; longer to practise",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

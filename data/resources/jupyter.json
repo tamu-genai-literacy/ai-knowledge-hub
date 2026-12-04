@@ -5,5 +5,16 @@
   "topics": [
     "Tools & Platforms"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "Jupyter provides a web-based interactive environment for creating and sharing computational documents that support code, narrative text, equations, and rich output across many programming languages.",
+  "prerequisites": "Basic familiarity with programming concepts and command-line usage; no specific Jupyter knowledge required.",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

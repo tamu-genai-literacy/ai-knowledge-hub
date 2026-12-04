@@ -6,5 +6,16 @@
     "Deep Learning",
     "Tools & Platforms"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A peer-reviewed research paper from the OSDI 2016 conference that introduces a novel architecture for scalable distributed transaction processing in cloud environments.",
+  "prerequisites": "Basic understanding of distributed systems and database concepts",
+  "estimated_time": "Self-paced (approximately 1 hour to read)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

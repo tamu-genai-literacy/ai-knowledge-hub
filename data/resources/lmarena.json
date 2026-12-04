@@ -6,5 +6,16 @@
     "Tools & Platforms",
     "LLMs"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "LM Arena is an interactive platform where users can experience and compare cutting-edge AI models in a battle mode, testing their capabilities and limitations.",
+  "prerequisites": "None",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
