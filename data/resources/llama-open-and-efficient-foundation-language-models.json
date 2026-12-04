@@ -5,5 +5,16 @@
   "topics": [
     "LLMs"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A 2023 arXiv preprint introducing LLaMA, a family of open-source foundation language models ranging from 7B to 65B parameters, demonstrating competitive performance with far fewer parameters than typical large models.",
+  "prerequisites": "Familiarity with basic machine learning concepts and natural language processing.",
+  "estimated_time": "About 30–45 minutes to skim",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

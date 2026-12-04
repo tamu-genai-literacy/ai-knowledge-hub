@@ -5,5 +5,16 @@
   "topics": [
     "Mixture of Experts"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A visual guide that explains Mixture-of-Experts (MoE) in large language models, using over 50 illustrations to clarify the roles of experts and the routing mechanism.",
+  "prerequisites": "None",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

@@ -5,5 +5,16 @@
   "topics": [
     "General"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A research paper introducing Large Concept Models (LCMs), which replace token-level language modeling with sentence-level representations using embedding spaces like SONAR, and evaluate them on tasks such as summarization and summary expansion.",
+  "prerequisites": "Basic familiarity with transformer architectures, language modeling, and sentence embedding concepts.",
+  "estimated_time": "1-2 hours",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

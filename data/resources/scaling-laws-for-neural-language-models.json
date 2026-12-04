@@ -5,5 +5,16 @@
   "topics": [
     "NN Scaling Laws"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A research paper presenting empirical scaling laws for neural language model performance, showing how loss scales with model size, dataset size, and compute.",
+  "prerequisites": "Basic familiarity with machine learning concepts and neural networks.",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
