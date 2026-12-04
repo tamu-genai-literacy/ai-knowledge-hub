@@ -5,5 +5,16 @@
   "topics": [
     "LangChain"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A beginner-friendly, free short course by Harrison Chase that teaches how to build a chatbot that can query your own documents using LangChain and retrieval-augmented generation.",
+  "prerequisites": "Basic Python programming knowledge; familiarity with large language models is helpful but not required.",
+  "estimated_time": "1 hour 8 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

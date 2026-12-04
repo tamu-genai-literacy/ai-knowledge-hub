@@ -5,5 +5,16 @@
   "topics": [
     "RAG"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A 2020 arXiv preprint introducing Retrieval-Augmented Generation (RAG), a framework that combines pre-trained language models with a retriever over a large non-parametric knowledge base to improve factual generation and QA.",
+  "prerequisites": "Familiarity with natural language processing concepts and basic machine learning (e.g., transformer models, fine-tuning).",
+  "estimated_time": "About 30–45 minutes for key sections",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

@@ -5,5 +5,16 @@
   "topics": [
     "LangChain"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A 1-hour-44-minute intermediate video course by Harrison Chase that teaches recent LLM API advances and builds a conversational agent using LangChain Expression Language (LCEL).",
+  "prerequisites": "Basic Python knowledge and familiarity with writing prompts for LLMs.",
+  "estimated_time": "1 hour 44 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

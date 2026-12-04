@@ -5,5 +5,16 @@
   "topics": [
     "LangChain"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "LangSmith is an agent engineering platform that helps developers build, trace, evaluate, and deploy AI agents, offering observability, evaluation, and fleet management tools.",
+  "prerequisites": "Basic familiarity with LLMs and a programming language such as Python or TypeScript",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

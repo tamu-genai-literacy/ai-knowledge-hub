@@ -5,5 +5,16 @@
   "topics": [
     "Hugging Face/Gradio"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A platform where the machine learning community shares models, datasets and demo apps (Spaces). Learners can browse and try open models, run demos in the browser, and use the documentation for libraries such as Transformers and Diffusers.",
+  "prerequisites": "None to browse; Python and basic ML to use models and libraries",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

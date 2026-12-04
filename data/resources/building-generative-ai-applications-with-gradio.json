@@ -5,5 +5,16 @@
   "topics": [
     "Hugging Face/Gradio"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A beginner-friendly short course (≈49 minutes) that teaches how to build and demo generative AI applications using Gradio, featuring 7 videos and 5 code examples.",
+  "prerequisites": "Basic Python knowledge; no prior Gradio experience required",
+  "estimated_time": "49 minutes (self-paced)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

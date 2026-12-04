@@ -5,5 +5,16 @@
   "topics": [
     "LangChain"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A beginner-friendly, ~1-hour-38-minute short course that teaches how to use the LangChain framework to build LLM-powered applications, instructed by Harrison Chase and Andrew Ng.",
+  "prerequisites": "Basic Python knowledge",
+  "estimated_time": "1 hour 38 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
