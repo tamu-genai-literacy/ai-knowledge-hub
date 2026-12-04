@@ -5,5 +5,16 @@
   "topics": [
     "Prompt Engineering"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A 2022 arXiv preprint that introduces chain-of-thought prompting, showing how prompting large language models with intermediate reasoning steps dramatically improves performance on complex tasks.",
+  "prerequisites": "Familiarity with large language models and basic prompting techniques.",
+  "estimated_time": "Self-paced (approx. 30 minutes to read)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }
