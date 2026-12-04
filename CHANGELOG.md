@@ -6,6 +6,9 @@ and versions follow [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
+- 154 resources from the ENTC 689 course notes (https://sabit-ekin.github.io/entc689-ai/, CC BY 4.0), with their
+  one-line notes as AI-written summaries, and the topics Machine Learning, Reinforcement Learning and Diffusion
+  Models, each with a place on the Explore map.
 - A daily **Archive traffic** workflow saves GitHub's repository traffic numbers, which GitHub keeps for only
   14 days, to the `traffic-data` branch. It needs a `TRAFFIC_TOKEN` secret (see `docs/maintaining.md`).
 
