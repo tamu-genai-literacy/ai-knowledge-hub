@@ -8,7 +8,7 @@ in issues, pull requests or any other project space.
 
 ## Reporting
 
-Report unacceptable behaviour to the project lead, Sabit Ekin, at **sabitekin@gmail.com**.
+Report unacceptable behaviour to the project lead, Sabit Ekin, at **sabitekin@tamu.edu**.
 Reports are handled confidentially. Maintainers may edit or remove contributions, and may temporarily or
 permanently ban contributors whose behaviour breaks this code, following the Covenant's
 [enforcement guidelines](https://www.contributor-covenant.org/version/2/1/code_of_conduct/#enforcement-guidelines).
