@@ -68,6 +68,9 @@ body:
         - "GANs"
         - "Variational Autoencoders"
         - "Unsupervised"
+        - "Tools & Platforms"
+        - "People to Follow"
+        - "AI Safety & Society"
     validations:
       required: true
   - type: dropdown

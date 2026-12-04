@@ -3,7 +3,8 @@
   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8",
   "type": "Video",
   "topics": [
-    "General"
+    "GANs",
+    "Variational Autoencoders"
   ],
   "added": "2025-12-08"
 }

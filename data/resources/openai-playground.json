@@ -3,7 +3,8 @@
   "url": "https://platform.openai.com/playground",
   "type": "Platform",
   "topics": [
-    "General"
+    "Tools & Platforms",
+    "Prompt Engineering"
   ],
   "added": "2025-12-08"
 }

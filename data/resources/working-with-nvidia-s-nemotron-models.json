@@ -3,7 +3,8 @@
   "url": "https://github.com/NVIDIA-NeMo/Nemotron",
   "type": "Site",
   "topics": [
-    "General"
+    "LLMs",
+    "Tools & Platforms"
   ],
   "summary": "NVIDIA's open, high-performance models for agentic AI.",
   "added": "2025-12-12"

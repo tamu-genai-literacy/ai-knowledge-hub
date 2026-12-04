@@ -3,7 +3,8 @@
   "url": "https://console.anthropic.com/",
   "type": "Platform",
   "topics": [
-    "General"
+    "Tools & Platforms",
+    "Prompt Engineering"
   ],
   "added": "2025-12-08"
 }
