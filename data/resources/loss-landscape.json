@@ -5,5 +5,16 @@
   "topics": [
     "Neural Networks"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "An interactive web hub that visualizes deep-learning loss landscapes and curates AI research, videos, courses, and tools.",
+  "prerequisites": "Basic familiarity with deep learning concepts and Python programming.",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

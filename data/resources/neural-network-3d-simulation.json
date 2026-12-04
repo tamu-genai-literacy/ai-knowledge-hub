@@ -5,5 +5,16 @@
   "topics": [
     "Neural Networks"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A YouTube video titled 'neural network 3d simulation' by Denis Dmitriev that demonstrates a 3D visualization of neural network learning processes.",
+  "prerequisites": "Basic understanding of neural networks and Python programming; no advanced math required",
+  "estimated_time": "15 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
