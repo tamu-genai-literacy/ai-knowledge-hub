@@ -66,7 +66,8 @@ function clashingClasses(atlasCss) {
   const hub = classes(readFileSync(join(ROOT, 'src', 'assets', 'styles.css'), 'utf8').replace(/\.atlas-(?:app|bar)\b[^{]*\{[^}]*\}/g, ''));
   return [...classes(atlasCss.replace(/\/\*[\s\S]*?\*\//g, ''))].filter((c) => hub.has(c) && !c.startsWith('atlas-'));
 }
-const word = (classes) => classes.map((c) => c.replace(/-/g, '\\-')).join('|');
+const escapeRe = (s) => s.replace(/[\\^$.*+?()[\]{}|\/-]/g, '\\$&');
+const word = (classes) => classes.map(escapeRe).join('|');
 /** Renames whole class names inside class="..." values (static text and quoted strings in ${...}). */
 function renameClassAttrs(text, classes) {
   if (!classes.length) return text;
@@ -81,7 +82,7 @@ function renameClassesJs(js, classes) {
 }
 function renameVars(text, names) {
   if (!names.length) return text;
-  const alt = names.map((n) => n.slice(2).replace(/[-]/g, '\\-')).join('|');
+  const alt = names.map((n) => escapeRe(n.slice(2))).join('|');
   return text.replace(new RegExp(`--(${alt})(?![a-zA-Z0-9-])`, 'g'), '--at-$1');
 }
 
@@ -144,6 +145,11 @@ async function main() {
     if (f === 'atlas.js') {
       if (!js.includes("'index.html#lecture-'")) throw new Error('atlas.js changed: course links not found. Update scripts/sync-atlas.mjs.');
       js = absolute(js);
+      // The address fragment (#/c/<id>, ...) is cut to the characters ids use before the Atlas reads it. The Atlas
+      // already looks every part up in its own lists; this makes sure no markup from the address reaches the page.
+      const ROUTE = "location.hash.replace(/^#\\/?/, '').split('/')";
+      if (!js.includes(ROUTE)) throw new Error('atlas.js changed: route() not found. Update scripts/sync-atlas.mjs.');
+      js = js.replace(ROUTE, ROUTE + ".map(s => s.replace(/[^\\w-]/g, ''))");
       // Page titles get the hub's name, as on the hub's other pages ("Timeline · AI Atlas · AI Knowledge Hub").
       js = js.replace(/document\.title = ([^;\n]+);/g, "document.title = $1 + (window.HUB_TITLE_SUFFIX || '');");
     }

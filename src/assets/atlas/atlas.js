@@ -550,7 +550,7 @@
 
   // ---------- router ----------
   function route() {
-    const [v, a, b] = location.hash.replace(/^#\/?/, '').split('/');
+    const [v, a, b] = location.hash.replace(/^#\/?/, '').split('/').map(s => s.replace(/[^\w-]/g, ''));
     if (v !== 'd' && v !== 'c' && curDom) { curDom = null; curSel = null; $('v-dom').innerHTML = ''; }
     if (v !== 'p' && v !== 'goal') { curPath = null; $('v-paths').innerHTML = ''; }
     if (v === 'd' && D[a]) renderDom(a, null);
