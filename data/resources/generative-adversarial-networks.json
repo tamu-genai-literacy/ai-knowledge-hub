@@ -5,5 +5,16 @@
   "topics": [
     "GANs"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A seminal 2014 paper introducing Generative Adversarial Networks (GANs), presenting a framework for estimating generative models via an adversarial process between a generator and a discriminator.",
+  "prerequisites": "Basic familiarity with machine learning concepts and optimization techniques.",
+  "estimated_time": "Self-paced (approximately 1-2 hours to read)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
