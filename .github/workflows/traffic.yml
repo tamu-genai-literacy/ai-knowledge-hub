@@ -1,0 +1,52 @@
+name: Archive traffic
+
+# GitHub keeps repository traffic for only 14 days. This saves it daily to the
+# traffic-data branch (traffic.json), so the counts can be reported later.
+# It reads GitHub's own counts and adds nothing to the site.
+
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: traffic
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # push to the traffic-data branch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Save traffic to the traffic-data branch
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: |
+          if [ -z "$TRAFFIC_TOKEN" ]; then
+            echo "::notice::TRAFFIC_TOKEN is not set, so traffic was not saved. See docs/maintaining.md."
+            exit 0
+          fi
+          cp scripts/traffic.mjs "$RUNNER_TEMP/traffic.mjs"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth=1 origin traffic-data; then
+            git switch -c traffic-data FETCH_HEAD
+          else
+            git switch --orphan traffic-data
+          fi
+          node "$RUNNER_TEMP/traffic.mjs" traffic.json
+          git add traffic.json
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git commit -m "Traffic for $(date -u +%F)"
+          git push origin traffic-data

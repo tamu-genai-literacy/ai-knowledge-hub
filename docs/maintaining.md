@@ -38,6 +38,25 @@ set the repository variable `OPENROUTER_MODEL`.
 - **Settings → Code security:** turn on private vulnerability reporting, Dependabot alerts and secret scanning.
 - **Settings → General:** tick **Template repository** so other campuses can click **Use this template**.
 
+## Keeping usage numbers
+
+GitHub keeps repository traffic (views, unique visitors, clones, referrers and popular pages of the repository on
+github.com) for only 14 days. The **Archive traffic** workflow saves it once a day to `traffic.json` on the
+`traffic-data` branch, so the numbers can be reported later. It reads GitHub's own counts; the site itself still
+has no analytics script or cookies, and GitHub Pages gives no visit counts for the site.
+
+To turn it on, a repository admin creates a token once:
+
+1. GitHub → **Settings → Developer settings → Fine-grained tokens → Generate new token**. Resource owner: the
+   organization; repository access: only this repository; permissions: **Administration: Read-only** (GitHub
+   requires this permission to read traffic). Pick an expiry and put a reminder in your calendar to renew it.
+2. In this repository, **Settings → Secrets and variables → Actions → New repository secret**, named
+   `TRAFFIC_TOKEN`.
+3. **Actions → Archive traffic → Run workflow** to save the first 14 days now.
+
+Without the secret the workflow does nothing and says so in its summary. The counts on `traffic-data` are public,
+like the rest of the repository; they hold no personal data.
+
 ## Editing topics and the Explore map
 
 - `data/topics.json`: the topic list and the order of sections on Browse. Keep the topic list in
