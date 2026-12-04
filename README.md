@@ -5,8 +5,9 @@ Part of the **Texas A&M Generative AI Literacy Initiative**, led by Sabit Ekin.
 
 **Live site:** https://tamu-genai-literacy.github.io/ai-knowledge-hub/
 
+- **Explore** (the home page): a zoomable map of the field, from foundations to building AI apps.
+  Each dot is one resource; zoom into an area, then a topic, to see what to read or watch.
 - **Browse:** search everything, and filter by topic, type and difficulty.
-- **Explore:** a zoomable map of the field, from foundations to building AI apps.
 - **No accounts, no tracking.** It is a static site on GitHub Pages and costs nothing to host.
 - **Open to contributions.** Anyone can suggest a resource through a form. A bot checks it, and a maintainer reviews it.
 
@@ -98,7 +99,8 @@ data/taxonomy.json     │
 site.config.json ──────┘
 ```
 
-- `src/`: the pages (plain HTML, CSS and JavaScript, with no framework).
+- `src/`: the pages (plain HTML, CSS and JavaScript, with no framework). `index.html` is Explore, `browse.html` is
+  Browse, and `src/partials/` holds the shared header and footer that the build pastes in.
 - `scripts/`: build, validation, the local server, issue-to-pull-request intake, AI drafts and the Supabase import.
 - `.github/workflows/`: deploy, checks, intake, AI drafts, CodeQL and OpenSSF Scorecard.
   Every action is pinned to a commit hash, and Dependabot keeps them current.

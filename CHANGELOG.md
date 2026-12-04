@@ -6,6 +6,15 @@ and versions follow [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Changed
+- Explore is now the home page (`/`); Browse moved to `/browse.html`. Old `explore.html` links and old
+  `#topic=` / `#q=` links on the home page still land in the right place.
+- New look across the site: a shared header and footer, a search box and live counts on the home page, light
+  and dark themes, and a mobile layout.
+- The Explore map is now one nested, zoomable map. Every resource is a dot; the side panel lists the areas,
+  then the resources in the part you zoomed into, numbered to match the dots.
+- Ideas borrowed from the students' phase-2 design: glassy map bubbles; a home-page intro on frosted glass over a
+  slowly drifting wall of real resources; a colour and icon for each kind of resource; and a preview card when you
+  click a dot, with Previous / Next to step through a topic.
 - The suggestion and AI-summary bots no longer start a separate check run; maintainers click **Approve and run workflows** on bot pull requests instead (documented in `docs/maintaining.md`).
 
 ## [1.0.0] - 2026-12-04

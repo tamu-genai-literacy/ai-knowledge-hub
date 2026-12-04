@@ -97,9 +97,9 @@
         on: { click: function () { (opts.onTopic || goTopic)(t); } }
       });
     })));
-    return el('article', { class: 'card' }, body);
+    return el('article', { class: 'card' + (opts.compact ? ' card-compact' : ''), 'data-id': r.id, 'data-type': r.type }, body);
   }
-  function goTopic(t) { location.href = './#topic=' + encodeURIComponent(t); }
+  function goTopic(t) { location.href = 'browse.html#topic=' + encodeURIComponent(t); }
 
   function repoUrl(site, path) {
     var base = 'https://github.com/' + (site.repository || '');
@@ -110,7 +110,16 @@
     var suggest = 'https://github.com/' + site.repository + '/issues/new?template=suggest-resource.yml';
     document.querySelectorAll('[data-suggest]').forEach(function (a) { a.href = suggest; });
     document.querySelectorAll('[data-repo-link]').forEach(function (a) { a.href = repoUrl(site, a.getAttribute('data-repo-link')); });
+    document.querySelectorAll('[data-issue]').forEach(function (a) {
+      a.href = 'https://github.com/' + site.repository + '/issues/new?template=' + a.getAttribute('data-issue');
+    });
   }
+
+  // Marks the current page in the main navigation.
+  var page = document.body.getAttribute('data-page');
+  document.querySelectorAll('.navlink[data-page]').forEach(function (a) {
+    if (a.getAttribute('data-page') === page) a.setAttribute('aria-current', 'page');
+  });
 
   function initTheme() {
     document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
@@ -144,5 +153,6 @@
   }
 
   initTheme();
-  window.Hub = { el: el, icon: icon, card: card, domain: domain, norm: norm, load: load, LEVELS: LEVELS };
+  window.Hub = { el: el, icon: icon, card: card, domain: domain, norm: norm, load: load, LEVELS: LEVELS,
+    safeUrl: safeUrl, isAi: isAi, aiBadge: aiBadge, goTopic: goTopic };
 })();
