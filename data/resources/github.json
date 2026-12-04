@@ -5,5 +5,16 @@
   "topics": [
     "General"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A platform for hosting code and collaborating on software with Git. Learners can find and study open-source AI projects, keep their own code under version control, and use tools such as Actions, Codespaces and the Copilot AI coding assistant.",
+  "prerequisites": "Basic programming; familiarity with Git helps",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }
