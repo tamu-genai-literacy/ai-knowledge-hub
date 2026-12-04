@@ -5,5 +5,16 @@
   "topics": [
     "RLHF"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "A recorded Hugging Face talk (Dec 2022) with Nathan Lambert on the basics of reinforcement learning from human feedback (RLHF): the models involved, the NLP and RL background needed, how it is applied to large language models like ChatGPT, and open questions.",
+  "prerequisites": "Basic machine learning; some familiarity with language models and reinforcement learning helps",
+  "estimated_time": "About 1 hour",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

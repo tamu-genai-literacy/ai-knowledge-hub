@@ -5,5 +5,16 @@
   "topics": [
     "LangChain"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A research paper introducing the FLAN framework for instruction-finetuning large language models, exploring scaling of tasks, model size, and chain-of-thought data, and reporting strong performance improvements.",
+  "prerequisites": "Basic familiarity with large language models and fine-tuning concepts.",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
