@@ -5,5 +5,16 @@
   "topics": [
     "General"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "Luis Serrano's YouTube channel explaining machine learning, probability, statistics and related math with illustrations and analogies rather than heavy formulas. Includes playlists on generative ML and neural networks, with videos on attention, transformers, LoRA, tokenization and RAG.",
+  "prerequisites": "None for most videos; high-school math helps.",
+  "estimated_time": "5–50 minute videos; self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

@@ -5,5 +5,16 @@
   "topics": [
     "General"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "Jay Alammar's blog featuring illustrated articles on transformer models, generative AI, Stable Diffusion, and related AI topics.",
+  "prerequisites": "None (beginner-friendly)",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }

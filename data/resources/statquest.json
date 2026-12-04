@@ -5,5 +5,16 @@
   "topics": [
     "General"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "Josh Starmer's YouTube channel breaking statistics, machine learning, data science and AI methods into small, simple steps. Playlists cover statistics fundamentals, regression, machine learning and neural networks/deep learning; recent videos include topics such as GRPO and activation functions.",
+  "prerequisites": "None; basic algebra helps.",
+  "estimated_time": "Videos mostly under 30 min; self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

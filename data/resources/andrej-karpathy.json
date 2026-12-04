@@ -5,5 +5,16 @@
   "topics": [
     "General"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "Andrej Karpathy's YouTube channel, with general-audience talks on large language models and code-along videos (including the Neural Networks: Zero to Hero series) that build neural networks, a tokenizer and GPT models from scratch in code.",
+  "prerequisites": "None for general talks; Python and basic calculus for the code-along series",
+  "estimated_time": "Self-paced; individual videos",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }
