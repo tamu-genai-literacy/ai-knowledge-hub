@@ -5,6 +5,10 @@ and versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- A daily **Archive traffic** workflow saves GitHub's repository traffic numbers, which GitHub keeps for only
+  14 days, to the `traffic-data` branch. It needs a `TRAFFIC_TOKEN` secret (see `docs/maintaining.md`).
+
 ### Changed
 - Explore is now the home page (`/`); Browse moved to `/browse.html`. Old `explore.html` links and old
   `#topic=` / `#q=` links on the home page still land in the right place.
