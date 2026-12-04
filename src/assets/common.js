@@ -111,7 +111,10 @@
     document.querySelectorAll('[data-suggest]').forEach(function (a) { a.href = suggest; });
     document.querySelectorAll('[data-repo-link]').forEach(function (a) { a.href = repoUrl(site, a.getAttribute('data-repo-link')); });
     document.querySelectorAll('[data-issue]').forEach(function (a) {
-      a.href = 'https://github.com/' + site.repository + '/issues/new?template=' + a.getAttribute('data-issue');
+      // Only plain template file names (such as bug-report.yml) are used, and they are URL-encoded.
+      var template = a.getAttribute('data-issue') || '';
+      if (!/^[\w-]+\.ya?ml$/.test(template)) return;
+      a.href = 'https://github.com/' + site.repository + '/issues/new?template=' + encodeURIComponent(template);
     });
   }
 
