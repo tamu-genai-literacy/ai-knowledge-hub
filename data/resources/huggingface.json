@@ -5,5 +5,16 @@
   "topics": [
     "Hugging Face/Gradio"
   ],
-  "added": "2025-12-08"
+  "difficulty": "intermediate",
+  "summary": "Hugging Face's official YouTube channel. Its playlists cover its courses (Hugging Face, Agents, MCP, Deep RL, diffusion models), Hub and Transformers.js tutorials, LeRobot videos, reading groups and talks.",
+  "prerequisites": "Python basics; some machine learning background helps for the course playlists",
+  "estimated_time": "Self-paced; videos of varied length",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

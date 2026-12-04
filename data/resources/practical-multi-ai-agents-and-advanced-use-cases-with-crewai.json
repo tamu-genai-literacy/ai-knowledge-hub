@@ -5,5 +5,16 @@
   "topics": [
     "Agentic AI"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A beginner-friendly, free short course (2h 39m) of 15 videos and 6 code examples that teaches how to build and deploy multi-agent systems using the CrewAI framework.",
+  "prerequisites": "Basic Python knowledge; no prior CrewAI experience required.",
+  "estimated_time": "2 hours 39 minutes (self-paced)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
