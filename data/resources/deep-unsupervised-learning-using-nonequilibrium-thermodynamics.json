@@ -3,7 +3,7 @@
   "url": "https://arxiv.org/abs/1503.03585",
   "type": "Paper",
   "topics": [
-    "Unsupervised"
+    "Diffusion Models"
   ],
   "difficulty": "advanced",
   "summary": "A 2015 arXiv paper introducing a diffusion-based framework for training deep generative models that are both flexible and computationally tractable.",
