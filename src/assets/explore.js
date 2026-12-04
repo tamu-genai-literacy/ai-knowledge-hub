@@ -440,13 +440,13 @@
     });
   })();
 
-  // ---------- hero: a slow-moving wall of real resources behind the intro ----------
+  // ---------- hero: slow-moving rows of real resources below the intro ----------
   function renderWall(resources) {
     var wall = $('hero-wall');
     var pool = resources.slice().sort(function (a, b) {
       return (b.summary ? 1 : 0) - (a.summary ? 1 : 0) || (hash(a.id) - hash(b.id));
     });
-    var rows = 4, per = 11;
+    var rows = 2, per = 12;
     for (var k = 0; k < rows; k++) {
       var picks = [];
       for (var j = 0; j < per; j++) picks.push(pool[(k * per + j) % pool.length]);
