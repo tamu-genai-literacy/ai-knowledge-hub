@@ -11,6 +11,7 @@
     "validate": "node scripts/validate.mjs",
     "test": "node --test \"tests/*.test.mjs\"",
     "serve": "node scripts/serve.mjs",
-    "start": "node scripts/build.mjs && node scripts/serve.mjs"
+    "start": "node scripts/build.mjs && node scripts/serve.mjs",
+    "sync:atlas": "node scripts/sync-atlas.mjs"
   }
 }
