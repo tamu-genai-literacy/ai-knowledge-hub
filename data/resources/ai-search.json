@@ -5,5 +5,16 @@
   "topics": [
     "People to Follow"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "A YouTube channel that aims to make AI easy to understand, with frequent videos on AI news, new models and tools, and AI research developments. Useful for keeping up with recent releases rather than structured learning.",
+  "prerequisites": "None",
+  "estimated_time": "Self-paced; individual videos",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "claude-opus-5-5"
 }

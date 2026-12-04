@@ -6,5 +6,16 @@
     "People to Follow",
     "LLMs"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A personal site showcasing visual, beginner-friendly guides on advanced AI topics such as Mixture of Experts, Mamba, quantization, and LLM agents, authored by psychologist-turned-AI engineer Maarten Grootendorst.",
+  "prerequisites": "Basic familiarity with machine learning concepts (e.g., neural networks, training) is helpful but not required; the guides are designed to be accessible to beginners.",
+  "estimated_time": "Self-paced (approximately 30-45 minutes per guide)",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }
