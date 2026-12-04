@@ -5,5 +5,16 @@
   "topics": [
     "RLHF"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A blog post announcing the integration of TRL (Transformer Reinforcement Learning) with PEFT to simplify RL fine-tuning of large language models, especially for RLHF workflows.",
+  "prerequisites": "Basic familiarity with LLMs, fine-tuning, and reinforcement learning concepts such as PPO",
+  "estimated_time": "Self-paced",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }

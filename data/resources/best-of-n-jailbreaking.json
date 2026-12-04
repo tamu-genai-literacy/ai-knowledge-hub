@@ -6,5 +6,16 @@
     "AI Safety & Society",
     "LLMs"
   ],
-  "added": "2025-12-08"
+  "difficulty": "advanced",
+  "summary": "A research paper introducing Best-of-N (BoN) Jailbreaking, a black-box method that generates many augmented prompts to force frontier AI models into producing harmful responses across text, vision, and audio modalities.",
+  "prerequisites": "Basic familiarity with large language models and prompt injection concepts; no advanced math required.",
+  "estimated_time": "30 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub)"
 }
