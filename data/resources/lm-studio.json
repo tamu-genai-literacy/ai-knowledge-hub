@@ -6,5 +6,16 @@
     "Tools & Platforms",
     "LLMs"
   ],
-  "added": "2025-12-08"
+  "difficulty": "beginner",
+  "summary": "LM Studio is a free desktop application that lets you run and interact with local large language models, offering both a GUI and headless deployment options.",
+  "prerequisites": "Basic familiarity with command line and Python is helpful but not required; the resource is beginner-friendly.",
+  "estimated_time": "About 30–45 minutes",
+  "added": "2025-12-08",
+  "ai_generated": [
+    "summary",
+    "prerequisites",
+    "estimated_time",
+    "difficulty"
+  ],
+  "ai_model": "nvidia/nemotron-3.5-super-vl:free (original hub); level: claude-opus-5-5"
 }
