@@ -150,6 +150,10 @@ async function main() {
       const ROUTE = "location.hash.replace(/^#\\/?/, '').split('/')";
       if (!js.includes(ROUTE)) throw new Error('atlas.js changed: route() not found. Update scripts/sync-atlas.mjs.');
       js = js.replace(ROUTE, ROUTE + ".map(s => s.replace(/[^\\w-]/g, ''))");
+      // The timeline slider's value goes into the address as a number.
+      const SLIDER = "location.replace('#/time/' + e.target.value)";
+      if (!js.includes(SLIDER)) throw new Error('atlas.js changed: timeline slider not found. Update scripts/sync-atlas.mjs.');
+      js = js.replace(SLIDER, "location.replace('#/time/' + (parseInt(e.target.value, 10) || 0))");
       // Page titles get the hub's name, as on the hub's other pages ("Timeline · AI Atlas · AI Knowledge Hub").
       js = js.replace(/document\.title = ([^;\n]+);/g, "document.title = $1 + (window.HUB_TITLE_SUFFIX || '');");
     }

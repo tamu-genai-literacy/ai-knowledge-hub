@@ -421,7 +421,7 @@
           <input type="range" id="tRange" min="0" max="${EV.length - 1}" value="0" aria-label="Milestone"><span class="prog" id="tCount"></span></div>
         <div class="tl-card" id="tCard" aria-live="polite"></div></div>
         <p class="ov-note" style="margin-left:0">The years after 2000 are drawn wider because so much happened in them. Each milestone links to its concept in the atlas.</p>`;
-      $('tRange').addEventListener('input', e => { stopPlay(); location.replace('#/time/' + e.target.value); });
+      $('tRange').addEventListener('input', e => { stopPlay(); location.replace('#/time/' + (parseInt(e.target.value, 10) || 0)); });
     }
     tIndex = Math.min(Math.max(0, isNaN(i) ? tIndex : i), EV.length - 1);
     const e = EV[tIndex], c = C[e[3]];
