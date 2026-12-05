@@ -458,6 +458,83 @@
     // The cards click through, but stay out of the tab order and away from screen readers: each card is shown
     // twice, and the same resources are reachable through the map and Browse.
     wall.querySelectorAll('a, button').forEach(function (n) { n.tabIndex = -1; });
+    driveWall(wall);
+  }
+
+  // The rows drift on their own, pause under the mouse, and can be held and dragged left or right (with a
+  // little momentum on release). A drag never counts as a click on the card under it.
+  function driveWall(wall) {
+    var rows = [].slice.call(wall.querySelectorAll('.wall-row')).map(function (row, i) {
+      return { row: row, x: 0, v: i % 2 ? 20 : -24, fling: 0, half: 0 };
+    });
+    var hover = false, drag = null, suppressClick = false, last = 0;
+    function measure() { rows.forEach(function (s) { s.half = s.row.scrollWidth / 2; }); }
+    function place(s) {
+      if (s.half) s.x = ((s.x % s.half) - s.half) % s.half; // keep it within one copy, so the loop has no seam
+      s.row.style.transform = 'translate3d(' + s.x + 'px,0,0)';
+    }
+    function tick(t) {
+      var dt = last ? Math.min((t - last) / 1000, 0.1) : 0;
+      last = t;
+      rows.forEach(function (s) {
+        if (drag && drag.s === s) return;
+        if (s.fling) {
+          s.x += s.fling * dt;
+          s.fling *= Math.pow(0.04, dt);
+          if (Math.abs(s.fling) < 8) s.fling = 0;
+        } else if (!hover && !reduceMotion) s.x += s.v * dt;
+        place(s);
+      });
+      requestAnimationFrame(tick);
+    }
+
+    rows.forEach(function (s) {
+      s.row.addEventListener('pointerdown', function (e) {
+        if (e.button !== 0) return;
+        suppressClick = false;
+        s.fling = 0;
+        drag = { s: s, id: e.pointerId, x0: e.clientX, start: s.x, moved: false, px: e.clientX, pt: e.timeStamp, vel: 0 };
+      });
+      s.row.addEventListener('pointermove', function (e) {
+        if (!drag || drag.s !== s || e.pointerId !== drag.id) return;
+        var dx = e.clientX - drag.x0;
+        if (!drag.moved) {
+          if (Math.abs(dx) < 6) return;
+          drag.moved = true;
+          s.row.setPointerCapture(e.pointerId);
+          wall.classList.add('dragging');
+        }
+        var dt = e.timeStamp - drag.pt;
+        if (dt > 0) drag.vel = 0.7 * ((e.clientX - drag.px) / dt * 1000) + 0.3 * drag.vel;
+        drag.px = e.clientX;
+        drag.pt = e.timeStamp;
+        s.x = drag.start + dx;
+        place(s);
+      });
+      function end(e) {
+        if (!drag || drag.s !== s || e.pointerId !== drag.id) return;
+        if (drag.moved) {
+          suppressClick = e.type === 'pointerup';
+          if (!reduceMotion && e.timeStamp - drag.pt < 80) s.fling = Math.max(-2500, Math.min(2500, drag.vel));
+          wall.classList.remove('dragging');
+        }
+        drag = null;
+      }
+      s.row.addEventListener('pointerup', end);
+      s.row.addEventListener('pointercancel', end);
+    });
+    wall.addEventListener('click', function (e) {
+      if (!suppressClick) return;
+      suppressClick = false;
+      e.preventDefault();
+      e.stopPropagation();
+    }, true);
+    wall.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    wall.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hover = true; });
+    wall.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hover = false; });
+    window.addEventListener('resize', measure);
+    measure();
+    requestAnimationFrame(tick);
   }
   function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return h; }
 

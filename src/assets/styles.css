@@ -117,15 +117,17 @@ a { color: inherit; }
   overflow: hidden; user-select: none;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-.hero-wall:hover .wall-row { animation-play-state: paused; }
-.wall-row { display: flex; width: max-content; animation: wall-drift 150s linear infinite; will-change: transform; }
-.wall-row:nth-child(2) { animation-direction: reverse; animation-duration: 180s; margin-left: -160px; }
-.wall-row:nth-child(3) { animation-duration: 130s; margin-left: -80px; }
-.wall-row:nth-child(4) { animation-direction: reverse; animation-duration: 165s; margin-left: -230px; }
-.wall-row .card { flex: none; width: 290px; height: 136px; margin-right: 18px; overflow: hidden; box-shadow: var(--shadow); }
+.hero-wall .wall-row { cursor: grab; touch-action: pan-y; }
+.hero-wall.dragging, .hero-wall.dragging * { cursor: grabbing; }
+.wall-row { display: flex; width: max-content; will-change: transform; }
+.wall-row:nth-child(2) { margin-left: -160px; }
+.wall-row .card { flex: none; width: 290px; margin-right: 18px; overflow: hidden; box-shadow: var(--shadow); }
 .wall-row .card p, .wall-row .facts { display: none; }
-.wall-row .card h3 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-@keyframes wall-drift { to { transform: translateX(-50%); } }
+/* The title keeps its two lines; the tags stay on one line and fade out at the edge instead of pushing into it. */
+.wall-row .card h3 { flex: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.wall-row .tags { flex-wrap: nowrap; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
+.wall-row .tag { flex: none; white-space: nowrap; }
 .atlas { scroll-margin-top: 84px; }
 
 .search { display: flex; align-items: center; gap: 10px; max-width: 660px; background: var(--surface);
@@ -345,7 +347,7 @@ mark { background: color-mix(in srgb, var(--focus) 28%, transparent); color: inh
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
   .hero-landing { padding: 44px 0 24px; }
   .hero-wall { margin-top: 34px; gap: 12px; }
-  .wall-row .card { width: 230px; height: 124px; }
+  .wall-row .card { width: 230px; }
   .preview-body { padding: 18px 18px 16px; }
   .preview h2 { font-size: 20px; }
   .preview-step { margin-left: 0; width: 100%; justify-content: center; }
