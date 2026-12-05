@@ -440,7 +440,7 @@
     });
   })();
 
-  // ---------- hero: slow-moving rows of real resources below the intro ----------
+  // ---------- hero: slow-moving rows of real resources below the intro (they pause under the pointer) ----------
   function renderWall(resources) {
     var wall = $('hero-wall');
     var pool = resources.slice().sort(function (a, b) {
@@ -455,6 +455,9 @@
       picks.concat(picks).forEach(function (r) { row.appendChild(H.card(r, { compact: true })); });
       wall.appendChild(row);
     }
+    // The cards click through, but stay out of the tab order and away from screen readers: each card is shown
+    // twice, and the same resources are reachable through the map and Browse.
+    wall.querySelectorAll('a, button').forEach(function (n) { n.tabIndex = -1; });
   }
   function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return h; }
 
