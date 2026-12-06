@@ -1,0 +1,16 @@
+{
+  "title": "Multi-Agent Orchestration in Practice: How Orkas Runs a Lead Agent and Its Sub-Agents",
+  "url": "https://orkas.ai/blog/agent-orchestration/",
+  "type": "Article",
+  "topics": [
+    "Agentic AI"
+  ],
+  "difficulty": "intermediate",
+  "summary": "An engineering article from the Orkas team walks through how a lead agent plans work as a dependency graph and how the runtime hands results between specialist agents. Learners can trace when a step becomes ready and see how the runtime handles failed steps.",
+  "added": "2026-12-06",
+  "ai_generated": [
+    "summary",
+    "difficulty"
+  ],
+  "ai_model": "OpenAI GPT-6 (Codex)"
+}
